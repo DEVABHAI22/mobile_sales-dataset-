@@ -1,0 +1,1001 @@
+sale_id,brand,model,unit_price,quantity_sold,discount_percent,total_sales_amount,city,store_name,payment_mode,sale_date
+1,Vivo,Vivo Ultra,72935,1,2,71476.3,Chennai,Croma,UPI,2023-12-22
+2,Samsung,Samsung Plus,43438,4,3,168539.44,Jaipur,Croma,Credit Card,2024-10-26
+3,Realme,Realme Max,15226,4,13,52986.48,Mumbai,Flipkart,UPI,2024-01-17
+4,OnePlus,OnePlus Max,118077,4,1,467584.92,Bangalore,Flipkart,EMI,2023-10-18
+5,Samsung,Samsung S,119896,3,5,341703.6,Mumbai,Local Store,Credit Card,2023-07-10
+6,Oppo,Oppo S,47871,4,20,153187.2,Nagpur,Local Store,UPI,2024-07-16
+7,Apple,Apple Pro,75085,5,9,341636.75,Jaipur,Croma,Debit Card,2023-08-15
+8,Vivo,Vivo Max,24500,5,14,105350.0,Pune,Local Store,Credit Card,2023-10-26
+9,Xiaomi,Xiaomi A,101968,4,5,387478.4,Chennai,Flipkart,Debit Card,2024-02-27
+10,OnePlus,OnePlus Pro,51835,3,3,150839.85,Hyderabad,Local Store,Cash,2023-12-23
+11,Infinix,Infinix Note,79282,5,6,372625.4,Bangalore,Reliance Digital,Cash,2023-07-25
+12,OnePlus,OnePlus Ultra,98550,5,8,453330.0,Pune,Amazon,Debit Card,2024-05-28
+13,Apple,Apple Max,77306,5,2,378799.4,Nagpur,Flipkart,Debit Card,2023-07-20
+14,OnePlus,OnePlus A,24052,1,20,19241.6,Jaipur,Amazon,Debit Card,2023-10-22
+15,Samsung,Samsung Note,83079,4,13,289114.92,Indore,Reliance Digital,UPI,2024-04-13
+16,Nokia,Nokia Max,104201,1,1,103158.99,Bangalore,Local Store,Debit Card,2023-08-28
+17,Vivo,Vivo Ultra,83567,1,1,82731.33,Delhi,Croma,EMI,2024-01-09
+18,Vivo,Vivo Ultra,31629,3,11,84449.43,Bangalore,Amazon,Credit Card,2023-05-31
+19,Xiaomi,Xiaomi Pro,80855,2,9,147156.1,Mumbai,Local Store,EMI,2024-10-11
+20,Vivo,Vivo Pro,17965,2,8,33055.6,Jaipur,Croma,Debit Card,2023-07-01
+21,Samsung,Samsung Plus,109440,5,8,503424.0,Kolkata,Croma,Credit Card,2023-05-05
+22,Samsung,Samsung Note,115455,3,1,342901.35,Chennai,Croma,EMI,2024-06-26
+23,Oppo,Oppo Max,117735,2,4,226051.2,Chennai,Flipkart,Credit Card,2023-01-02
+24,Samsung,Samsung Max,27775,3,17,69159.75,Hyderabad,Flipkart,Debit Card,2023-03-26
+25,Xiaomi,Xiaomi A,52637,5,10,236866.5,Hyderabad,Flipkart,EMI,2023-05-13
+26,Nokia,Nokia Plus,108913,3,16,274460.76,Pune,Amazon,Credit Card,2024-05-23
+27,Xiaomi,Xiaomi Pro,110654,4,16,371797.44,Pune,Local Store,Debit Card,2023-05-08
+28,Vivo,Vivo A,49990,3,16,125974.8,Delhi,Amazon,EMI,2024-03-19
+29,Infinix,Infinix Max,107918,5,20,431672.0,Nagpur,Local Store,Cash,2023-10-17
+30,Infinix,Infinix Ultra,86773,2,20,138836.8,Chennai,Local Store,Credit Card,2024-06-23
+31,Realme,Realme S,74693,4,12,262919.36,Bangalore,Amazon,Debit Card,2024-08-20
+32,Vivo,Vivo S,77475,4,17,257217.0,Pune,Croma,EMI,2024-04-19
+33,Xiaomi,Xiaomi Max,111323,3,16,280533.96,Hyderabad,Amazon,Cash,2023-03-11
+34,Apple,Apple Plus,66003,5,19,267312.15,Jaipur,Amazon,Debit Card,2023-08-07
+35,Motorola,Motorola A,103881,1,12,91415.28,Chennai,Local Store,Debit Card,2023-10-20
+36,Vivo,Vivo Pro,58158,1,11,51760.62,Hyderabad,Amazon,UPI,2024-09-18
+37,Oppo,Oppo A,18972,1,5,18023.4,Jaipur,Reliance Digital,Cash,2023-11-23
+38,Vivo,Vivo A,90827,2,12,159855.52,Indore,Local Store,Cash,2024-04-30
+39,Apple,Apple Max,44587,2,15,75797.9,Kolkata,Reliance Digital,UPI,2024-05-30
+40,OnePlus,OnePlus Plus,89819,2,11,159877.82,Mumbai,Croma,EMI,2023-01-02
+41,Samsung,Samsung S,47798,4,19,154865.52,Hyderabad,Flipkart,EMI,2024-05-22
+42,Motorola,Motorola A,96212,1,19,77931.72,Jaipur,Flipkart,EMI,2024-01-31
+43,Infinix,Infinix Ultra,69707,5,19,282313.35,Mumbai,Amazon,EMI,2023-01-05
+44,Motorola,Motorola S,76645,1,8,70513.4,Hyderabad,Flipkart,Debit Card,2023-02-10
+45,OnePlus,OnePlus Pro,113000,3,19,274590.0,Nagpur,Reliance Digital,EMI,2023-09-07
+46,Infinix,Infinix Ultra,76396,5,9,347601.8,Bangalore,Reliance Digital,Cash,2023-08-14
+47,Infinix,Infinix Ultra,42988,5,2,210641.2,Indore,Reliance Digital,Cash,2024-08-13
+48,Xiaomi,Xiaomi S,116681,4,9,424718.84,Kolkata,Local Store,Credit Card,2024-05-26
+49,Samsung,Samsung Ultra,88387,3,10,238644.9,Pune,Flipkart,Cash,2023-07-12
+50,Motorola,Motorola A,37469,2,9,68193.58,Nagpur,Reliance Digital,Credit Card,2024-09-23
+51,Xiaomi,Xiaomi S,42865,2,9,78014.3,Bangalore,Local Store,Cash,2024-08-18
+52,Motorola,Motorola Note,85513,5,7,397635.45,Chennai,Croma,UPI,2024-08-11
+53,Infinix,Infinix Max,118416,4,2,464190.72,Pune,Reliance Digital,EMI,2023-01-05
+54,Motorola,Motorola Pro,22389,1,1,22165.11,Delhi,Amazon,Debit Card,2024-09-04
+55,Samsung,Samsung Max,25898,3,19,62932.14,Delhi,Local Store,Credit Card,2024-06-13
+56,Xiaomi,Xiaomi S,21670,3,20,52008.0,Hyderabad,Amazon,Credit Card,2023-11-16
+57,Samsung,Samsung Pro,105884,1,2,103766.32,Delhi,Reliance Digital,EMI,2023-09-17
+58,Oppo,Oppo A,72431,2,3,140516.14,Pune,Amazon,Credit Card,2024-02-02
+59,Apple,Apple Plus,116881,2,2,229086.76,Chennai,Reliance Digital,Debit Card,2024-02-19
+60,Motorola,Motorola Pro,110765,1,6,104119.1,Kolkata,Local Store,Debit Card,2023-03-22
+61,Samsung,Samsung A,104647,2,20,167435.2,Hyderabad,Flipkart,Debit Card,2024-10-14
+62,Nokia,Nokia Pro,84425,4,0,337700.0,Jaipur,Flipkart,Cash,2023-12-24
+63,OnePlus,OnePlus Note,62581,3,0,187743.0,Delhi,Amazon,Credit Card,2024-08-26
+64,Motorola,Motorola Ultra,118803,2,16,199589.04,Bangalore,Flipkart,EMI,2024-10-02
+65,Oppo,Oppo S,49744,3,0,149232.0,Indore,Reliance Digital,Debit Card,2023-04-05
+66,Xiaomi,Xiaomi Plus,14440,5,13,62814.0,Chennai,Croma,Credit Card,2024-09-16
+67,OnePlus,OnePlus Plus,8110,2,2,15895.6,Chennai,Croma,Cash,2023-11-20
+68,Infinix,Infinix Ultra,115521,4,11,411254.76,Kolkata,Local Store,Debit Card,2023-01-15
+69,Vivo,Vivo Max,37656,4,3,146105.28,Chennai,Reliance Digital,EMI,2024-09-15
+70,Oppo,Oppo Note,92302,2,17,153221.32,Indore,Amazon,EMI,2024-07-31
+71,Realme,Realme Note,88401,5,12,388964.4,Hyderabad,Croma,EMI,2024-02-25
+72,Nokia,Nokia Plus,39831,1,10,35847.9,Hyderabad,Local Store,Credit Card,2023-02-16
+73,Vivo,Vivo Max,98716,4,0,394864.0,Nagpur,Reliance Digital,Credit Card,2023-03-02
+74,Motorola,Motorola S,37344,4,3,144894.72,Kolkata,Croma,UPI,2023-06-10
+75,Realme,Realme Plus,76404,5,0,382020.0,Delhi,Reliance Digital,EMI,2023-12-31
+76,Vivo,Vivo Note,16279,1,4,15627.84,Hyderabad,Croma,Debit Card,2024-06-20
+77,Vivo,Vivo Ultra,89010,1,16,74768.4,Hyderabad,Flipkart,Debit Card,2023-12-22
+78,Realme,Realme Note,103114,4,7,383584.08,Mumbai,Local Store,Cash,2023-08-22
+79,Nokia,Nokia Pro,103991,5,12,457560.4,Delhi,Local Store,Credit Card,2024-09-25
+80,OnePlus,OnePlus A,106164,5,9,483046.2,Pune,Flipkart,EMI,2024-08-05
+81,Xiaomi,Xiaomi A,20945,1,2,20526.1,Pune,Croma,Debit Card,2023-12-03
+82,Motorola,Motorola Max,72810,2,19,117952.2,Bangalore,Local Store,EMI,2023-01-03
+83,Motorola,Motorola Pro,115210,4,0,460840.0,Mumbai,Flipkart,EMI,2024-05-15
+84,Xiaomi,Xiaomi S,119916,4,8,441290.88,Jaipur,Flipkart,Debit Card,2024-07-14
+85,Xiaomi,Xiaomi Plus,116157,4,3,450689.16,Jaipur,Flipkart,Credit Card,2023-09-04
+86,Motorola,Motorola Note,33138,1,7,30818.34,Hyderabad,Croma,Debit Card,2023-05-29
+87,OnePlus,OnePlus Plus,32028,4,2,125549.76,Mumbai,Reliance Digital,Cash,2023-06-07
+88,Nokia,Nokia Plus,47622,4,18,156200.16,Jaipur,Reliance Digital,EMI,2024-10-20
+89,Oppo,Oppo Ultra,21593,4,16,72552.48,Kolkata,Croma,UPI,2023-04-26
+90,Xiaomi,Xiaomi A,65590,3,14,169222.2,Delhi,Reliance Digital,UPI,2024-11-16
+91,Vivo,Vivo Pro,76767,1,10,69090.3,Nagpur,Flipkart,EMI,2023-11-21
+92,Motorola,Motorola Pro,13515,2,13,23516.1,Pune,Local Store,UPI,2024-03-20
+93,Apple,Apple Ultra,20095,3,15,51242.25,Indore,Reliance Digital,Debit Card,2023-06-22
+94,Apple,Apple Pro,50199,3,13,131019.39,Pune,Reliance Digital,Cash,2023-05-07
+95,OnePlus,OnePlus Pro,20186,2,17,33508.76,Bangalore,Flipkart,Debit Card,2023-09-09
+96,Samsung,Samsung Plus,109612,2,4,210455.04,Mumbai,Croma,EMI,2024-09-01
+97,Infinix,Infinix Plus,85841,1,19,69531.21,Kolkata,Amazon,Cash,2023-09-20
+98,Xiaomi,Xiaomi Note,117072,3,14,302045.76,Nagpur,Reliance Digital,UPI,2024-09-25
+99,Nokia,Nokia S,42691,2,17,70867.06,Jaipur,Flipkart,UPI,2023-07-12
+100,Apple,Apple Max,101254,2,5,192382.6,Delhi,Local Store,EMI,2024-07-04
+101,Oppo,Oppo Note,22330,3,15,56941.5,Nagpur,Flipkart,Cash,2023-05-17
+102,Nokia,Nokia Max,33375,1,4,32040.0,Mumbai,Croma,EMI,2023-02-06
+103,Oppo,Oppo S,67807,3,2,199352.58,Mumbai,Local Store,Cash,2024-03-01
+104,OnePlus,OnePlus A,76952,1,16,64639.68,Nagpur,Amazon,Credit Card,2024-06-21
+105,Infinix,Infinix Ultra,24728,1,5,23491.6,Jaipur,Amazon,UPI,2024-01-13
+106,Samsung,Samsung Note,83623,2,3,162228.62,Bangalore,Reliance Digital,UPI,2023-07-04
+107,Samsung,Samsung Note,39407,2,13,68568.18,Indore,Reliance Digital,Credit Card,2024-03-01
+108,Samsung,Samsung Max,8382,2,10,15087.6,Indore,Flipkart,EMI,2024-07-18
+109,Xiaomi,Xiaomi A,30092,5,17,124881.8,Indore,Croma,Credit Card,2023-05-05
+110,Xiaomi,Xiaomi Pro,103749,2,9,188823.18,Delhi,Amazon,Debit Card,2023-01-28
+111,Vivo,Vivo Ultra,105785,1,3,102611.45,Jaipur,Amazon,Credit Card,2024-11-24
+112,OnePlus,OnePlus Note,83704,1,20,66963.2,Pune,Croma,UPI,2023-09-04
+113,Apple,Apple Note,74432,4,14,256046.08,Mumbai,Reliance Digital,Credit Card,2023-08-14
+114,Motorola,Motorola Plus,43772,1,6,41145.68,Kolkata,Local Store,Debit Card,2024-11-11
+115,Apple,Apple Plus,109319,3,3,318118.29,Bangalore,Reliance Digital,EMI,2023-08-19
+116,Realme,Realme S,48701,1,11,43343.89,Bangalore,Reliance Digital,EMI,2023-06-17
+117,Motorola,Motorola S,38845,2,7,72251.7,Kolkata,Flipkart,Debit Card,2023-09-18
+118,Samsung,Samsung Max,47990,2,18,78703.6,Nagpur,Croma,UPI,2024-03-16
+119,Apple,Apple A,80395,5,3,389915.75,Pune,Flipkart,UPI,2023-06-30
+120,Xiaomi,Xiaomi S,26855,4,7,99900.6,Hyderabad,Local Store,EMI,2023-12-20
+121,Motorola,Motorola Pro,26541,3,8,73253.16,Mumbai,Local Store,EMI,2023-11-07
+122,Apple,Apple A,66078,2,6,124226.64,Bangalore,Croma,Credit Card,2023-10-11
+123,Realme,Realme Plus,10763,4,18,35302.64,Delhi,Flipkart,Debit Card,2023-05-28
+124,Nokia,Nokia Plus,48440,4,14,166633.6,Hyderabad,Amazon,Credit Card,2023-06-15
+125,Apple,Apple Plus,47423,5,3,230001.55,Pune,Local Store,Debit Card,2023-12-11
+126,Oppo,Oppo Plus,95267,2,8,175291.28,Pune,Local Store,UPI,2023-12-02
+127,Xiaomi,Xiaomi A,15487,2,13,26947.38,Bangalore,Flipkart,UPI,2024-09-02
+128,Infinix,Infinix Max,18128,4,9,65985.92,Pune,Amazon,Debit Card,2024-04-11
+129,Infinix,Infinix S,100004,3,19,243009.72,Kolkata,Croma,Cash,2023-05-09
+130,Motorola,Motorola Max,108753,2,17,180529.98,Pune,Local Store,UPI,2023-02-03
+131,Samsung,Samsung Note,79849,2,8,146922.16,Kolkata,Croma,UPI,2024-08-18
+132,Nokia,Nokia A,92582,4,10,333295.2,Pune,Local Store,UPI,2023-08-12
+133,Oppo,Oppo Pro,103567,1,11,92174.63,Chennai,Flipkart,UPI,2024-09-02
+134,Motorola,Motorola Max,44084,1,16,37030.56,Mumbai,Croma,UPI,2024-11-10
+135,Samsung,Samsung S,97028,4,2,380349.76,Hyderabad,Local Store,Credit Card,2023-05-20
+136,Infinix,Infinix S,24492,1,17,20328.36,Bangalore,Croma,Debit Card,2024-03-10
+137,Infinix,Infinix S,45782,1,1,45324.18,Mumbai,Amazon,Cash,2023-06-03
+138,Infinix,Infinix S,63671,3,1,189102.87,Kolkata,Flipkart,Credit Card,2024-07-04
+139,OnePlus,OnePlus Pro,65279,1,13,56792.73,Jaipur,Croma,UPI,2023-01-13
+140,Xiaomi,Xiaomi Max,46683,1,15,39680.55,Indore,Reliance Digital,Debit Card,2023-03-25
+141,Oppo,Oppo A,15223,4,7,56629.56,Bangalore,Amazon,Credit Card,2023-05-22
+142,Vivo,Vivo Plus,70311,5,18,288275.1,Delhi,Flipkart,Debit Card,2024-01-25
+143,Oppo,Oppo Plus,80050,4,16,268968.0,Kolkata,Amazon,Debit Card,2024-05-24
+144,Oppo,Oppo Note,53972,2,5,102546.8,Kolkata,Croma,EMI,2023-10-17
+145,Oppo,Oppo Pro,36493,2,7,67876.98,Hyderabad,Reliance Digital,Debit Card,2023-04-14
+146,Vivo,Vivo Max,108921,2,20,174273.6,Indore,Croma,Credit Card,2023-01-27
+147,Motorola,Motorola Plus,24795,4,16,83311.2,Chennai,Croma,Cash,2023-04-02
+148,Oppo,Oppo Plus,72074,5,0,360370.0,Indore,Local Store,EMI,2023-01-11
+149,Vivo,Vivo S,86835,2,2,170196.6,Bangalore,Amazon,Debit Card,2023-03-13
+150,Nokia,Nokia Max,51408,3,20,123379.2,Bangalore,Reliance Digital,Credit Card,2023-09-05
+151,Oppo,Oppo Plus,66025,3,0,198075.0,Nagpur,Reliance Digital,UPI,2023-09-17
+152,Nokia,Nokia S,75901,1,14,65274.86,Indore,Reliance Digital,Debit Card,2024-02-19
+153,Vivo,Vivo Plus,63340,1,7,58906.2,Jaipur,Local Store,UPI,2023-02-07
+154,Motorola,Motorola A,90550,1,16,76062.0,Delhi,Reliance Digital,Credit Card,2024-09-28
+155,OnePlus,OnePlus Pro,16681,1,18,13678.42,Chennai,Local Store,Credit Card,2024-05-20
+156,Realme,Realme Ultra,110486,3,2,324828.84,Kolkata,Local Store,Debit Card,2023-04-12
+157,Realme,Realme Plus,62357,5,19,252545.85,Kolkata,Flipkart,Cash,2024-02-06
+158,Infinix,Infinix Pro,25554,1,14,21976.44,Hyderabad,Croma,UPI,2023-02-23
+159,Xiaomi,Xiaomi A,17727,1,13,15422.49,Kolkata,Croma,Credit Card,2023-04-05
+160,Oppo,Oppo Plus,78789,2,8,144971.76,Mumbai,Reliance Digital,Debit Card,2023-03-18
+161,Nokia,Nokia Plus,59132,4,3,229432.16,Delhi,Local Store,Debit Card,2023-12-01
+162,Samsung,Samsung Note,23170,4,4,88972.8,Chennai,Croma,EMI,2024-03-02
+163,Xiaomi,Xiaomi Ultra,38313,4,0,153252.0,Hyderabad,Flipkart,Debit Card,2023-07-23
+164,Nokia,Nokia S,51345,2,8,94474.8,Hyderabad,Local Store,Credit Card,2023-08-26
+165,Motorola,Motorola A,24116,2,18,39550.24,Hyderabad,Reliance Digital,EMI,2024-10-04
+166,Vivo,Vivo Pro,117888,3,11,314760.96,Kolkata,Local Store,Cash,2024-03-30
+167,Realme,Realme Plus,34132,4,19,110587.68,Indore,Reliance Digital,Debit Card,2023-06-03
+168,OnePlus,OnePlus Max,117813,4,0,471252.0,Bangalore,Local Store,Cash,2024-03-14
+169,Apple,Apple A,10924,4,20,34956.8,Pune,Local Store,Credit Card,2023-05-20
+170,Oppo,Oppo S,80510,1,13,70043.7,Delhi,Local Store,UPI,2024-06-12
+171,Infinix,Infinix Pro,113048,5,1,559587.6,Indore,Amazon,UPI,2023-05-11
+172,Infinix,Infinix Max,103085,4,16,346365.6,Delhi,Flipkart,Cash,2023-07-27
+173,Vivo,Vivo A,116015,2,18,190264.6,Bangalore,Croma,Debit Card,2023-01-24
+174,Infinix,Infinix S,19973,1,14,17176.78,Mumbai,Reliance Digital,UPI,2024-10-14
+175,Samsung,Samsung Pro,29151,4,12,102611.52,Delhi,Amazon,Credit Card,2023-08-28
+176,Realme,Realme A,17579,3,2,51682.26,Kolkata,Amazon,UPI,2024-03-14
+177,Motorola,Motorola Max,15250,1,20,12200.0,Pune,Amazon,EMI,2023-10-12
+178,Nokia,Nokia Plus,109975,4,11,391511.0,Kolkata,Reliance Digital,EMI,2024-02-14
+179,Vivo,Vivo S,106479,1,18,87312.78,Mumbai,Local Store,EMI,2023-03-05
+180,Oppo,Oppo Max,53673,2,11,95537.94,Bangalore,Flipkart,EMI,2024-03-28
+181,Nokia,Nokia Max,56847,3,19,138138.21,Kolkata,Local Store,EMI,2024-11-21
+182,Nokia,Nokia Pro,82200,4,9,299208.0,Indore,Flipkart,Cash,2023-08-22
+183,Nokia,Nokia A,72029,5,15,306123.25,Chennai,Croma,Debit Card,2024-02-11
+184,Nokia,Nokia A,101852,3,6,287222.64,Delhi,Croma,Debit Card,2024-04-24
+185,Xiaomi,Xiaomi Ultra,118480,5,9,539084.0,Nagpur,Reliance Digital,EMI,2024-03-10
+186,Samsung,Samsung Plus,43288,5,1,214275.6,Chennai,Reliance Digital,EMI,2024-02-29
+187,Oppo,Oppo S,119032,2,13,207115.68,Hyderabad,Reliance Digital,UPI,2023-01-07
+188,Samsung,Samsung Max,101524,5,19,411172.2,Bangalore,Flipkart,UPI,2024-03-05
+189,Motorola,Motorola Note,52046,2,13,90560.04,Chennai,Local Store,Debit Card,2023-08-17
+190,Apple,Apple S,35323,1,3,34263.31,Pune,Flipkart,Cash,2024-01-02
+191,Vivo,Vivo Plus,21962,1,6,20644.28,Chennai,Amazon,Cash,2024-02-03
+192,Nokia,Nokia Note,36776,1,8,33833.92,Jaipur,Local Store,Cash,2023-03-26
+193,Xiaomi,Xiaomi Pro,37749,1,0,37749.0,Indore,Croma,Credit Card,2023-11-21
+194,Oppo,Oppo Max,69952,4,2,274211.84,Bangalore,Flipkart,EMI,2023-11-12
+195,Vivo,Vivo Pro,15976,2,9,29076.32,Kolkata,Reliance Digital,Cash,2023-04-05
+196,Nokia,Nokia A,99600,3,2,292824.0,Kolkata,Local Store,Debit Card,2023-09-11
+197,Xiaomi,Xiaomi Ultra,107803,5,20,431212.0,Pune,Local Store,Debit Card,2023-05-03
+198,Realme,Realme A,119522,4,8,439840.96,Indore,Reliance Digital,UPI,2024-08-03
+199,Oppo,Oppo Pro,38411,5,19,155564.55,Hyderabad,Local Store,Credit Card,2023-01-01
+200,Motorola,Motorola Plus,29280,2,7,54460.8,Kolkata,Flipkart,Debit Card,2024-10-13
+201,Nokia,Nokia Plus,84203,3,19,204613.29,Chennai,Reliance Digital,Cash,2023-03-14
+202,Oppo,Oppo Note,79772,4,9,290370.08,Delhi,Local Store,UPI,2024-03-14
+203,OnePlus,OnePlus Pro,43014,5,8,197864.4,Kolkata,Flipkart,Cash,2024-01-03
+204,Infinix,Infinix Plus,28886,3,15,73659.3,Hyderabad,Local Store,EMI,2023-12-04
+205,Vivo,Vivo Pro,115676,4,2,453449.92,Kolkata,Flipkart,EMI,2023-07-27
+206,Vivo,Vivo Plus,41435,4,10,149166.0,Jaipur,Reliance Digital,Credit Card,2023-03-18
+207,Apple,Apple Note,43225,3,17,107630.25,Delhi,Amazon,UPI,2024-07-02
+208,Samsung,Samsung Ultra,9565,3,5,27260.25,Nagpur,Flipkart,Cash,2024-01-12
+209,Samsung,Samsung S,14998,4,14,51593.12,Jaipur,Reliance Digital,EMI,2024-05-01
+210,Infinix,Infinix Ultra,27551,1,18,22591.82,Indore,Local Store,Cash,2024-11-27
+211,OnePlus,OnePlus Plus,32634,5,10,146853.0,Hyderabad,Flipkart,Credit Card,2023-01-05
+212,Oppo,Oppo S,27263,2,7,50709.18,Kolkata,Reliance Digital,Cash,2023-08-26
+213,Realme,Realme Plus,72174,5,14,310348.2,Indore,Reliance Digital,EMI,2023-09-19
+214,Xiaomi,Xiaomi Max,117578,5,5,558495.5,Indore,Flipkart,EMI,2024-08-23
+215,Motorola,Motorola Note,118629,4,6,446045.04,Kolkata,Flipkart,Cash,2024-05-27
+216,Oppo,Oppo Pro,35291,3,9,96344.43,Nagpur,Local Store,Cash,2024-03-21
+217,Motorola,Motorola Ultra,87384,5,7,406335.6,Mumbai,Amazon,UPI,2024-06-28
+218,Oppo,Oppo Note,87020,1,19,70486.2,Indore,Flipkart,EMI,2024-07-04
+219,Oppo,Oppo Pro,76861,5,17,318973.15,Bangalore,Amazon,Cash,2023-07-28
+220,Xiaomi,Xiaomi Plus,100830,1,12,88730.4,Delhi,Reliance Digital,Cash,2024-09-19
+221,Vivo,Vivo A,73029,3,3,212514.39,Hyderabad,Flipkart,EMI,2023-11-16
+222,Motorola,Motorola Plus,89055,2,20,142488.0,Nagpur,Croma,Cash,2023-02-03
+223,Vivo,Vivo Max,18323,2,0,36646.0,Mumbai,Amazon,Cash,2023-02-13
+224,Vivo,Vivo A,52347,3,17,130344.03,Indore,Croma,EMI,2023-07-04
+225,Realme,Realme Max,106021,1,11,94358.69,Jaipur,Local Store,Debit Card,2024-06-23
+226,Motorola,Motorola Ultra,54350,3,19,132070.5,Pune,Amazon,UPI,2024-04-03
+227,Realme,Realme S,14275,2,12,25124.0,Kolkata,Local Store,Cash,2023-02-06
+228,Oppo,Oppo Max,18941,4,3,73491.08,Hyderabad,Local Store,EMI,2024-06-14
+229,Oppo,Oppo Ultra,18747,2,0,37494.0,Nagpur,Amazon,Debit Card,2024-04-08
+230,Nokia,Nokia Ultra,54249,1,0,54249.0,Kolkata,Croma,Debit Card,2024-03-05
+231,Infinix,Infinix Pro,106938,4,8,393531.84,Indore,Reliance Digital,Cash,2024-03-18
+232,Realme,Realme Pro,96052,3,0,288156.0,Pune,Croma,UPI,2024-04-30
+233,Oppo,Oppo S,19184,5,8,88246.4,Delhi,Croma,Cash,2023-02-28
+234,Realme,Realme S,66543,1,1,65877.57,Kolkata,Croma,Debit Card,2023-02-23
+235,Samsung,Samsung A,60591,2,0,121182.0,Jaipur,Amazon,Debit Card,2023-11-07
+236,Vivo,Vivo Ultra,113817,1,1,112678.83,Indore,Croma,Cash,2023-06-13
+237,Apple,Apple A,105887,4,11,376957.72,Chennai,Croma,Debit Card,2023-09-26
+238,Apple,Apple S,106074,3,8,292764.24,Hyderabad,Flipkart,UPI,2024-01-16
+239,Realme,Realme Pro,112302,1,17,93210.66,Nagpur,Flipkart,EMI,2023-10-24
+240,Infinix,Infinix Note,25122,4,0,100488.0,Indore,Amazon,Cash,2023-07-05
+241,Infinix,Infinix Pro,84164,1,1,83322.36,Bangalore,Reliance Digital,UPI,2024-06-18
+242,Motorola,Motorola Note,90520,5,15,384710.0,Delhi,Local Store,EMI,2023-05-27
+243,Oppo,Oppo Plus,8880,2,13,15451.2,Delhi,Amazon,Cash,2024-10-05
+244,Nokia,Nokia A,77637,4,16,260860.32,Kolkata,Amazon,Credit Card,2024-11-12
+245,Nokia,Nokia S,42393,3,1,125907.21,Nagpur,Reliance Digital,UPI,2024-05-25
+246,OnePlus,OnePlus Pro,60199,4,16,202268.64,Pune,Amazon,Credit Card,2024-06-26
+247,Motorola,Motorola Pro,53639,2,1,106205.22,Jaipur,Amazon,Cash,2023-06-13
+248,Xiaomi,Xiaomi Ultra,26542,2,15,45121.4,Delhi,Flipkart,EMI,2024-10-31
+249,Motorola,Motorola Note,110830,1,8,101963.6,Chennai,Croma,UPI,2024-10-27
+250,Apple,Apple Pro,57717,5,15,245297.25,Jaipur,Reliance Digital,UPI,2023-01-10
+251,Realme,Realme Plus,74644,2,9,135852.08,Mumbai,Croma,EMI,2024-08-22
+252,Oppo,Oppo A,107167,2,12,188613.92,Pune,Flipkart,EMI,2023-03-28
+253,Xiaomi,Xiaomi Note,105991,5,20,423964.0,Hyderabad,Flipkart,Credit Card,2023-02-28
+254,Realme,Realme A,56662,4,17,188117.84,Nagpur,Amazon,Debit Card,2024-08-28
+255,Vivo,Vivo Max,17947,1,6,16870.18,Chennai,Flipkart,Cash,2024-03-16
+256,Realme,Realme S,105300,5,17,436995.0,Delhi,Amazon,Debit Card,2023-04-07
+257,Xiaomi,Xiaomi S,119153,4,6,448015.28,Pune,Local Store,UPI,2023-07-17
+258,OnePlus,OnePlus Max,95313,2,9,173469.66,Bangalore,Local Store,Debit Card,2024-04-30
+259,Samsung,Samsung Plus,64134,1,1,63492.66,Jaipur,Croma,Debit Card,2024-09-26
+260,Apple,Apple Ultra,58496,4,7,217605.12,Mumbai,Flipkart,UPI,2024-11-24
+261,Realme,Realme Pro,105062,4,3,407640.56,Pune,Amazon,Credit Card,2024-09-02
+262,Realme,Realme Ultra,26642,3,12,70334.88,Indore,Flipkart,Credit Card,2024-10-04
+263,Nokia,Nokia Ultra,111982,1,10,100783.8,Kolkata,Croma,Cash,2023-01-22
+264,OnePlus,OnePlus Pro,22062,2,20,35299.2,Hyderabad,Local Store,EMI,2023-10-17
+265,Samsung,Samsung Max,13434,5,5,63811.5,Kolkata,Croma,Cash,2024-08-28
+266,Oppo,Oppo Ultra,96116,2,5,182620.4,Nagpur,Reliance Digital,Debit Card,2024-07-21
+267,Infinix,Infinix Pro,86252,1,3,83664.44,Mumbai,Amazon,Credit Card,2023-11-13
+268,OnePlus,OnePlus S,57412,1,3,55689.64,Delhi,Local Store,Credit Card,2024-06-04
+269,Apple,Apple Plus,37289,5,8,171529.4,Nagpur,Croma,EMI,2023-01-16
+270,Vivo,Vivo Note,96327,4,13,335217.96,Kolkata,Croma,Credit Card,2023-04-02
+271,Realme,Realme Max,74886,4,20,239635.2,Hyderabad,Reliance Digital,Debit Card,2024-09-09
+272,Samsung,Samsung S,107559,1,2,105407.82,Jaipur,Croma,UPI,2024-06-09
+273,Xiaomi,Xiaomi S,118969,4,7,442564.68,Kolkata,Reliance Digital,EMI,2023-11-01
+274,Infinix,Infinix Plus,92985,2,5,176671.5,Nagpur,Flipkart,Cash,2023-07-21
+275,Realme,Realme Note,101848,1,9,92681.68,Hyderabad,Local Store,Cash,2023-05-22
+276,Realme,Realme A,108358,2,10,195044.4,Pune,Flipkart,Cash,2023-11-13
+277,Oppo,Oppo S,35247,4,1,139578.12,Jaipur,Amazon,UPI,2024-11-16
+278,Infinix,Infinix Ultra,70586,5,2,345871.4,Mumbai,Flipkart,EMI,2024-08-01
+279,Oppo,Oppo Plus,38883,5,6,182750.1,Chennai,Croma,Credit Card,2023-11-26
+280,Oppo,Oppo Max,60368,2,6,113491.84,Nagpur,Flipkart,Credit Card,2023-07-19
+281,Samsung,Samsung A,116123,2,2,227601.08,Chennai,Reliance Digital,EMI,2023-03-20
+282,OnePlus,OnePlus Max,51107,1,19,41396.67,Mumbai,Croma,Debit Card,2024-10-05
+283,Samsung,Samsung Ultra,58836,5,1,291238.2,Chennai,Croma,UPI,2024-07-10
+284,Motorola,Motorola Pro,40396,5,11,179762.2,Delhi,Croma,UPI,2023-08-04
+285,Vivo,Vivo Note,93427,4,4,358759.68,Delhi,Croma,UPI,2023-11-19
+286,Vivo,Vivo Max,89090,1,9,81071.9,Indore,Flipkart,Debit Card,2024-03-06
+287,Xiaomi,Xiaomi Note,64381,2,9,117173.42,Indore,Amazon,Cash,2023-07-15
+288,Nokia,Nokia Ultra,72924,3,18,179393.04,Hyderabad,Amazon,EMI,2023-09-20
+289,Oppo,Oppo A,47177,3,2,138700.38,Jaipur,Flipkart,Credit Card,2023-04-01
+290,OnePlus,OnePlus Max,53636,3,10,144817.2,Delhi,Flipkart,Debit Card,2024-06-04
+291,Nokia,Nokia Ultra,86235,2,0,172470.0,Hyderabad,Reliance Digital,Debit Card,2024-11-05
+292,Xiaomi,Xiaomi A,81505,1,10,73354.5,Indore,Flipkart,EMI,2023-03-11
+293,OnePlus,OnePlus S,13021,1,3,12630.37,Chennai,Local Store,Credit Card,2024-11-07
+294,Nokia,Nokia S,74465,1,0,74465.0,Indore,Reliance Digital,Credit Card,2023-12-21
+295,Motorola,Motorola A,79858,4,1,316237.68,Pune,Reliance Digital,Debit Card,2023-05-18
+296,Infinix,Infinix Plus,77654,5,0,388270.0,Mumbai,Local Store,UPI,2023-02-18
+297,Vivo,Vivo Plus,85373,2,15,145134.1,Mumbai,Amazon,EMI,2023-08-16
+298,Xiaomi,Xiaomi S,58027,4,12,204255.04,Hyderabad,Reliance Digital,Cash,2024-03-14
+299,Oppo,Oppo Pro,75275,2,4,144528.0,Kolkata,Reliance Digital,EMI,2024-10-02
+300,Apple,Apple A,84166,4,20,269331.2,Mumbai,Croma,Credit Card,2023-10-15
+301,Apple,Apple Pro,30134,2,19,48817.08,Bangalore,Reliance Digital,Cash,2024-08-29
+302,Xiaomi,Xiaomi S,83796,1,8,77092.32,Chennai,Croma,Cash,2023-07-22
+303,Oppo,Oppo Plus,117231,5,20,468924.0,Hyderabad,Flipkart,Debit Card,2024-11-27
+304,Realme,Realme A,82053,2,11,146054.34,Kolkata,Flipkart,UPI,2023-03-25
+305,Vivo,Vivo Max,47730,2,19,77322.6,Hyderabad,Reliance Digital,UPI,2023-01-08
+306,Oppo,Oppo S,96037,5,5,456175.75,Jaipur,Reliance Digital,Credit Card,2024-03-01
+307,Samsung,Samsung Plus,96131,2,2,188416.76,Delhi,Local Store,Debit Card,2023-02-03
+308,Vivo,Vivo Ultra,88534,1,16,74368.56,Jaipur,Local Store,UPI,2024-10-26
+309,Vivo,Vivo A,29708,2,3,57633.52,Pune,Croma,UPI,2024-01-11
+310,Infinix,Infinix S,53355,4,3,207017.4,Mumbai,Reliance Digital,EMI,2023-09-05
+311,Apple,Apple A,17270,1,1,17097.3,Jaipur,Flipkart,Credit Card,2023-12-29
+312,Oppo,Oppo Note,70201,5,5,333454.75,Indore,Reliance Digital,Debit Card,2024-03-22
+313,Infinix,Infinix A,25636,2,2,50246.56,Hyderabad,Croma,Credit Card,2024-11-30
+314,Nokia,Nokia A,47047,4,13,163723.56,Nagpur,Local Store,Debit Card,2023-10-04
+315,Motorola,Motorola Plus,17428,5,11,77554.6,Pune,Flipkart,Credit Card,2024-10-01
+316,Xiaomi,Xiaomi Note,106080,2,18,173971.2,Nagpur,Croma,Debit Card,2023-08-20
+317,OnePlus,OnePlus Max,12515,4,7,46555.8,Chennai,Amazon,UPI,2023-10-30
+318,Vivo,Vivo Ultra,108066,3,19,262600.38,Jaipur,Croma,Cash,2024-02-22
+319,Xiaomi,Xiaomi Note,95075,2,1,188248.5,Bangalore,Flipkart,Credit Card,2023-07-29
+320,Apple,Apple A,20700,3,17,51543.0,Bangalore,Flipkart,Cash,2024-09-07
+321,Xiaomi,Xiaomi Plus,71239,5,19,288517.95,Delhi,Croma,Debit Card,2024-01-07
+322,OnePlus,OnePlus A,49582,1,17,41153.06,Indore,Amazon,Credit Card,2024-01-19
+323,Nokia,Nokia Max,93487,5,6,439388.9,Bangalore,Reliance Digital,UPI,2024-04-21
+324,OnePlus,OnePlus Plus,92822,5,12,408416.8,Mumbai,Reliance Digital,Debit Card,2023-11-20
+325,Motorola,Motorola S,64546,1,9,58736.86,Hyderabad,Croma,Debit Card,2024-01-05
+326,OnePlus,OnePlus Max,44769,5,15,190268.25,Pune,Flipkart,EMI,2023-08-30
+327,Nokia,Nokia Note,110702,2,13,192621.48,Indore,Local Store,Cash,2023-01-18
+328,Vivo,Vivo S,111070,5,14,477601.0,Bangalore,Local Store,EMI,2024-03-15
+329,Infinix,Infinix Pro,55975,4,3,217183.0,Pune,Flipkart,UPI,2023-01-07
+330,Vivo,Vivo Plus,95562,4,8,351668.16,Bangalore,Croma,EMI,2024-04-18
+331,Samsung,Samsung Note,59052,2,14,101569.44,Delhi,Reliance Digital,Debit Card,2023-01-08
+332,Motorola,Motorola A,22982,2,11,40907.96,Delhi,Local Store,EMI,2023-09-01
+333,Oppo,Oppo Ultra,106960,4,15,363664.0,Nagpur,Croma,Debit Card,2024-03-14
+334,Infinix,Infinix Pro,62422,3,12,164794.08,Delhi,Amazon,EMI,2023-09-19
+335,Realme,Realme Ultra,96718,1,16,81243.12,Nagpur,Local Store,EMI,2024-10-08
+336,Infinix,Infinix Plus,79036,5,19,320095.8,Indore,Local Store,UPI,2023-02-16
+337,Motorola,Motorola A,100819,5,6,473849.3,Chennai,Flipkart,EMI,2023-08-22
+338,Apple,Apple Pro,25479,4,12,89686.08,Kolkata,Local Store,Debit Card,2023-12-30
+339,Samsung,Samsung Note,37692,1,12,33168.96,Indore,Reliance Digital,EMI,2023-11-27
+340,Motorola,Motorola A,12275,4,1,48609.0,Jaipur,Amazon,EMI,2024-10-20
+341,Nokia,Nokia Max,14953,3,2,43961.82,Pune,Croma,Credit Card,2024-02-25
+342,Samsung,Samsung A,42808,1,6,40239.52,Indore,Reliance Digital,EMI,2024-02-23
+343,OnePlus,OnePlus A,84059,2,4,161393.28,Jaipur,Amazon,Cash,2024-05-07
+344,OnePlus,OnePlus A,60854,5,16,255586.8,Mumbai,Amazon,Credit Card,2024-05-28
+345,Nokia,Nokia Pro,99973,1,9,90975.43,Delhi,Amazon,UPI,2023-07-23
+346,Motorola,Motorola Max,69394,4,18,227612.32,Chennai,Reliance Digital,UPI,2023-07-11
+347,Oppo,Oppo S,11758,4,12,41388.16,Mumbai,Reliance Digital,Cash,2023-12-18
+348,Vivo,Vivo Ultra,89199,1,13,77603.13,Pune,Local Store,Cash,2023-07-15
+349,Infinix,Infinix S,99854,3,16,251632.08,Delhi,Croma,UPI,2024-04-16
+350,OnePlus,OnePlus Ultra,117084,1,4,112400.64,Chennai,Local Store,UPI,2023-02-26
+351,Nokia,Nokia Max,61781,2,1,122326.38,Pune,Croma,Cash,2023-08-07
+352,Xiaomi,Xiaomi Note,66856,3,1,198562.32,Delhi,Amazon,Debit Card,2023-03-28
+353,Vivo,Vivo Pro,118814,5,1,588129.3,Pune,Local Store,UPI,2024-08-22
+354,Nokia,Nokia A,80791,5,14,347401.3,Delhi,Flipkart,Debit Card,2024-07-30
+355,Apple,Apple Plus,91653,2,16,153977.04,Jaipur,Reliance Digital,EMI,2024-03-20
+356,Oppo,Oppo A,51262,5,15,217863.5,Delhi,Local Store,Cash,2023-12-24
+357,Oppo,Oppo Max,66673,5,19,270025.65,Hyderabad,Amazon,Debit Card,2023-02-09
+358,Samsung,Samsung A,41803,4,13,145474.44,Chennai,Reliance Digital,EMI,2023-10-14
+359,Realme,Realme Max,8904,2,4,17095.68,Delhi,Croma,EMI,2024-02-13
+360,Apple,Apple Note,62045,2,12,109199.2,Chennai,Reliance Digital,Cash,2023-09-29
+361,Infinix,Infinix A,56231,1,15,47796.35,Bangalore,Flipkart,Cash,2023-02-21
+362,Samsung,Samsung Pro,114729,3,5,326977.65,Mumbai,Flipkart,Debit Card,2023-10-11
+363,OnePlus,OnePlus S,86943,4,7,323427.96,Indore,Local Store,Debit Card,2023-04-21
+364,Oppo,Oppo A,67207,4,18,220438.96,Chennai,Croma,Credit Card,2024-02-06
+365,Infinix,Infinix A,23183,4,2,90877.36,Kolkata,Flipkart,UPI,2023-11-25
+366,OnePlus,OnePlus Max,27858,1,10,25072.2,Hyderabad,Croma,Debit Card,2023-10-17
+367,Motorola,Motorola Max,111514,4,0,446056.0,Delhi,Flipkart,Cash,2023-08-06
+368,OnePlus,OnePlus Max,111825,4,8,411516.0,Hyderabad,Local Store,Debit Card,2024-09-16
+369,Realme,Realme Max,109725,3,4,316008.0,Pune,Flipkart,EMI,2024-01-30
+370,Apple,Apple S,13841,5,20,55364.0,Chennai,Flipkart,Credit Card,2024-09-05
+371,Apple,Apple Ultra,41961,1,15,35666.85,Delhi,Local Store,Debit Card,2024-05-13
+372,Vivo,Vivo A,23715,1,15,20157.75,Kolkata,Flipkart,Cash,2023-03-12
+373,Nokia,Nokia Ultra,72140,5,20,288560.0,Indore,Local Store,Debit Card,2023-10-28
+374,Oppo,Oppo Max,22793,4,6,85701.68,Indore,Reliance Digital,UPI,2023-04-14
+375,Apple,Apple Note,63099,3,7,176046.21,Nagpur,Reliance Digital,Cash,2023-10-14
+376,Xiaomi,Xiaomi S,73454,4,9,267372.56,Jaipur,Reliance Digital,Debit Card,2024-01-22
+377,OnePlus,OnePlus Ultra,99486,2,15,169126.2,Indore,Local Store,UPI,2023-12-23
+378,Vivo,Vivo Note,50914,5,15,216384.5,Delhi,Local Store,Credit Card,2023-11-17
+379,OnePlus,OnePlus S,85179,4,7,316865.88,Mumbai,Flipkart,EMI,2023-05-02
+380,Xiaomi,Xiaomi Max,94141,3,14,242883.78,Chennai,Flipkart,EMI,2024-09-22
+381,Vivo,Vivo Plus,95497,2,8,175714.48,Mumbai,Flipkart,Debit Card,2023-02-04
+382,Samsung,Samsung S,19090,2,16,32071.2,Pune,Amazon,Credit Card,2024-02-23
+383,Infinix,Infinix Plus,72315,5,5,343496.25,Pune,Flipkart,UPI,2023-06-24
+384,Nokia,Nokia Pro,20772,2,16,34896.96,Hyderabad,Croma,Cash,2024-07-28
+385,Vivo,Vivo Max,108012,2,19,174979.44,Bangalore,Local Store,EMI,2023-10-25
+386,Oppo,Oppo A,29435,2,20,47096.0,Nagpur,Amazon,Credit Card,2023-07-21
+387,Apple,Apple Pro,17140,4,5,65132.0,Jaipur,Local Store,UPI,2023-04-07
+388,Apple,Apple Plus,109996,4,10,395985.6,Indore,Flipkart,EMI,2024-01-12
+389,Xiaomi,Xiaomi S,16238,4,8,59755.84,Jaipur,Flipkart,Credit Card,2024-01-14
+390,Motorola,Motorola Plus,80585,4,2,315893.2,Chennai,Flipkart,UPI,2024-01-10
+391,Realme,Realme Note,29175,2,3,56599.5,Hyderabad,Local Store,EMI,2023-08-17
+392,Vivo,Vivo Ultra,45215,4,19,146496.6,Kolkata,Amazon,EMI,2023-04-23
+393,Vivo,Vivo Note,25383,2,12,44674.08,Pune,Croma,UPI,2024-11-20
+394,Samsung,Samsung S,60923,1,0,60923.0,Delhi,Amazon,Credit Card,2023-12-09
+395,OnePlus,OnePlus Max,47854,2,13,83265.96,Jaipur,Local Store,EMI,2023-12-13
+396,Nokia,Nokia Max,111659,2,20,178654.4,Chennai,Reliance Digital,UPI,2023-07-07
+397,Apple,Apple Ultra,109609,3,2,322250.46,Indore,Reliance Digital,Cash,2023-02-08
+398,Motorola,Motorola Note,54050,4,11,192418.0,Chennai,Flipkart,Debit Card,2023-08-13
+399,Realme,Realme Plus,62710,2,6,117894.8,Jaipur,Local Store,Credit Card,2023-08-01
+400,Infinix,Infinix Note,103829,3,7,289682.91,Jaipur,Reliance Digital,Cash,2023-05-31
+401,OnePlus,OnePlus Max,25542,5,10,114939.0,Pune,Reliance Digital,UPI,2024-01-03
+402,Realme,Realme Ultra,117321,5,16,492748.2,Jaipur,Croma,EMI,2024-03-30
+403,Motorola,Motorola A,20619,4,5,78352.2,Nagpur,Local Store,EMI,2023-06-21
+404,Realme,Realme Ultra,21522,4,1,85227.12,Pune,Flipkart,Debit Card,2023-11-17
+405,Nokia,Nokia Max,45807,3,3,133298.37,Indore,Local Store,EMI,2023-12-31
+406,OnePlus,OnePlus A,62853,2,15,106850.1,Indore,Amazon,Credit Card,2024-03-28
+407,Motorola,Motorola Note,60471,2,20,96753.6,Bangalore,Flipkart,EMI,2023-08-13
+408,Nokia,Nokia Note,23967,1,4,23008.32,Pune,Amazon,Debit Card,2024-09-30
+409,Apple,Apple Plus,100692,4,7,374574.24,Jaipur,Local Store,Cash,2023-12-01
+410,OnePlus,OnePlus Note,29298,5,1,145025.1,Mumbai,Local Store,Cash,2023-01-15
+411,Nokia,Nokia A,26855,2,7,49950.3,Delhi,Amazon,UPI,2024-03-03
+412,Motorola,Motorola A,87751,5,19,355391.55,Nagpur,Flipkart,EMI,2023-07-19
+413,Motorola,Motorola A,79028,4,1,312950.88,Bangalore,Flipkart,Credit Card,2023-04-02
+414,Xiaomi,Xiaomi Plus,95874,5,10,431433.0,Mumbai,Reliance Digital,EMI,2024-04-14
+415,Vivo,Vivo S,23840,3,11,63652.8,Chennai,Local Store,EMI,2023-04-11
+416,Infinix,Infinix S,31238,4,12,109957.76,Jaipur,Flipkart,Debit Card,2024-03-10
+417,Motorola,Motorola Pro,32754,4,18,107433.12,Delhi,Amazon,Cash,2024-07-31
+418,Nokia,Nokia Note,94993,4,2,372372.56,Hyderabad,Croma,EMI,2023-02-09
+419,Infinix,Infinix Plus,119546,5,15,508070.5,Chennai,Flipkart,Debit Card,2023-01-16
+420,Motorola,Motorola Pro,17027,4,19,55167.48,Indore,Flipkart,Debit Card,2023-03-03
+421,Oppo,Oppo Max,118821,3,17,295864.29,Delhi,Local Store,UPI,2023-06-25
+422,Apple,Apple A,45205,2,14,77752.6,Pune,Reliance Digital,EMI,2023-02-26
+423,Samsung,Samsung Note,29509,4,11,105052.04,Nagpur,Croma,Cash,2024-04-14
+424,Apple,Apple Max,10705,5,4,51384.0,Kolkata,Flipkart,Credit Card,2023-01-06
+425,Oppo,Oppo Plus,96107,5,2,470924.3,Delhi,Flipkart,EMI,2023-05-21
+426,OnePlus,OnePlus A,94145,5,3,456603.25,Jaipur,Flipkart,Credit Card,2024-03-25
+427,Samsung,Samsung Plus,103136,5,20,412544.0,Kolkata,Amazon,Cash,2023-09-03
+428,Infinix,Infinix S,103246,2,12,181712.96,Pune,Amazon,EMI,2023-04-07
+429,Realme,Realme A,21653,1,1,21436.47,Kolkata,Croma,Debit Card,2024-11-25
+430,Apple,Apple Note,47225,1,10,42502.5,Jaipur,Flipkart,Cash,2023-09-16
+431,Realme,Realme A,17761,4,1,70333.56,Delhi,Local Store,Credit Card,2024-01-18
+432,Samsung,Samsung A,40567,2,19,65718.54,Jaipur,Reliance Digital,Cash,2023-09-14
+433,Oppo,Oppo S,23033,4,2,90289.36,Chennai,Flipkart,EMI,2024-01-03
+434,Infinix,Infinix A,113392,5,9,515933.6,Kolkata,Amazon,UPI,2023-01-15
+435,Infinix,Infinix Note,64687,2,12,113849.12,Hyderabad,Local Store,Debit Card,2024-09-08
+436,Samsung,Samsung Max,49897,2,0,99794.0,Pune,Reliance Digital,EMI,2024-10-25
+437,Nokia,Nokia Max,44812,2,16,75284.16,Chennai,Reliance Digital,Credit Card,2024-09-21
+438,Oppo,Oppo Plus,30646,1,14,26355.56,Pune,Croma,Cash,2023-09-24
+439,Realme,Realme Note,68825,4,13,239511.0,Pune,Croma,Cash,2024-06-06
+440,Apple,Apple Note,69940,4,13,243391.2,Indore,Local Store,UPI,2023-05-05
+441,Realme,Realme Pro,73756,2,6,138661.28,Jaipur,Reliance Digital,Debit Card,2024-09-05
+442,Nokia,Nokia Plus,22895,5,6,107606.5,Chennai,Flipkart,UPI,2024-02-09
+443,Xiaomi,Xiaomi Note,87063,5,7,404842.95,Indore,Flipkart,Debit Card,2024-07-09
+444,Oppo,Oppo Max,109849,1,15,93371.65,Pune,Local Store,UPI,2023-06-06
+445,Infinix,Infinix Note,79748,3,8,220104.48,Pune,Croma,UPI,2023-07-06
+446,Vivo,Vivo S,95310,5,14,409833.0,Jaipur,Local Store,Credit Card,2023-01-06
+447,Xiaomi,Xiaomi Plus,115062,5,17,477507.3,Bangalore,Local Store,EMI,2023-04-14
+448,Nokia,Nokia Plus,60618,2,4,116386.56,Kolkata,Croma,EMI,2024-01-21
+449,OnePlus,OnePlus Pro,103220,1,6,97026.8,Mumbai,Flipkart,UPI,2023-08-01
+450,Xiaomi,Xiaomi Plus,21157,2,17,35120.62,Pune,Reliance Digital,EMI,2023-02-25
+451,Vivo,Vivo S,15847,4,14,54513.68,Mumbai,Flipkart,Cash,2023-07-18
+452,Oppo,Oppo Note,112111,3,2,329606.34,Pune,Flipkart,UPI,2024-08-03
+453,Realme,Realme Max,82575,3,15,210566.25,Mumbai,Croma,Debit Card,2023-11-02
+454,Apple,Apple Note,83533,3,5,238069.05,Chennai,Amazon,EMI,2024-11-22
+455,Nokia,Nokia Ultra,64394,4,6,242121.44,Chennai,Reliance Digital,EMI,2023-08-19
+456,Motorola,Motorola A,118934,3,17,296145.66,Nagpur,Amazon,Debit Card,2024-08-10
+457,Oppo,Oppo Note,95417,1,9,86829.47,Hyderabad,Local Store,Credit Card,2024-07-11
+458,Realme,Realme Pro,114308,2,19,185178.96,Kolkata,Reliance Digital,Debit Card,2024-05-01
+459,Vivo,Vivo Max,7391,2,11,13155.98,Indore,Amazon,Debit Card,2023-01-10
+460,OnePlus,OnePlus A,22853,1,18,18739.46,Delhi,Croma,UPI,2023-04-30
+461,Samsung,Samsung Plus,19651,4,15,66813.4,Pune,Flipkart,Debit Card,2023-12-18
+462,Xiaomi,Xiaomi Ultra,77296,3,18,190148.16,Jaipur,Croma,Cash,2023-03-22
+463,Xiaomi,Xiaomi Plus,52710,1,15,44803.5,Indore,Local Store,Credit Card,2023-07-03
+464,OnePlus,OnePlus A,59333,4,17,196985.56,Indore,Amazon,Debit Card,2023-01-30
+465,Samsung,Samsung Plus,24169,5,13,105135.15,Delhi,Croma,Cash,2023-08-15
+466,Vivo,Vivo Note,80693,5,13,351014.55,Delhi,Amazon,EMI,2024-06-28
+467,Motorola,Motorola Ultra,92345,2,1,182843.1,Jaipur,Local Store,Credit Card,2023-06-24
+468,Xiaomi,Xiaomi S,7129,2,7,13259.94,Nagpur,Reliance Digital,Credit Card,2024-07-04
+469,Infinix,Infinix Max,39456,3,15,100612.8,Bangalore,Flipkart,Credit Card,2023-02-01
+470,Oppo,Oppo A,11611,5,11,51668.95,Bangalore,Reliance Digital,Cash,2023-02-10
+471,Xiaomi,Xiaomi S,80106,3,3,233108.46,Kolkata,Local Store,Debit Card,2024-09-18
+472,Realme,Realme S,62975,3,1,187035.75,Delhi,Croma,UPI,2023-07-27
+473,Motorola,Motorola A,68396,5,3,331720.6,Indore,Croma,Debit Card,2024-01-22
+474,Vivo,Vivo Note,114812,4,9,417915.68,Bangalore,Local Store,Debit Card,2023-03-11
+475,Vivo,Vivo S,110425,1,20,88340.0,Jaipur,Flipkart,Credit Card,2024-07-17
+476,Xiaomi,Xiaomi Max,59976,1,5,56977.2,Indore,Flipkart,UPI,2023-02-04
+477,Samsung,Samsung Ultra,11785,3,9,32173.05,Kolkata,Amazon,EMI,2024-02-14
+478,Vivo,Vivo Max,18049,4,2,70752.08,Mumbai,Local Store,EMI,2023-04-24
+479,Nokia,Nokia Ultra,28754,5,7,133706.1,Delhi,Amazon,Debit Card,2024-04-16
+480,Xiaomi,Xiaomi A,78409,4,1,310499.64,Chennai,Croma,UPI,2023-02-23
+481,Apple,Apple S,24777,1,3,24033.69,Hyderabad,Local Store,UPI,2024-11-06
+482,Vivo,Vivo Plus,79098,1,10,71188.2,Bangalore,Flipkart,Cash,2024-11-24
+483,Motorola,Motorola Ultra,26117,1,5,24811.15,Mumbai,Reliance Digital,EMI,2023-05-19
+484,Realme,Realme Max,44187,4,20,141398.4,Indore,Amazon,UPI,2024-08-18
+485,Apple,Apple Plus,14060,2,5,26714.0,Hyderabad,Local Store,UPI,2024-03-25
+486,Realme,Realme Note,74440,5,16,312648.0,Jaipur,Local Store,Cash,2023-05-17
+487,Xiaomi,Xiaomi Ultra,52881,1,7,49179.33,Pune,Reliance Digital,Credit Card,2023-10-04
+488,Apple,Apple Pro,115304,5,13,501572.4,Delhi,Local Store,Debit Card,2023-06-05
+489,Nokia,Nokia A,87923,1,19,71217.63,Hyderabad,Reliance Digital,Cash,2024-07-26
+490,Motorola,Motorola S,49647,1,8,45675.24,Hyderabad,Reliance Digital,EMI,2024-02-17
+491,Xiaomi,Xiaomi Ultra,8156,2,8,15007.04,Hyderabad,Local Store,Cash,2023-03-27
+492,Apple,Apple Pro,36418,3,11,97236.06,Kolkata,Flipkart,Debit Card,2023-12-07
+493,Realme,Realme Note,16651,1,2,16317.98,Chennai,Croma,EMI,2024-03-26
+494,Realme,Realme Pro,20650,4,7,76818.0,Pune,Local Store,Credit Card,2024-09-02
+495,Oppo,Oppo S,16489,4,19,53424.36,Pune,Amazon,EMI,2023-03-03
+496,Motorola,Motorola S,36251,5,19,146816.55,Delhi,Reliance Digital,UPI,2023-04-18
+497,Realme,Realme Note,65862,2,6,123820.56,Chennai,Reliance Digital,EMI,2024-10-11
+498,Vivo,Vivo Pro,20621,5,14,88670.3,Kolkata,Amazon,EMI,2024-10-01
+499,Apple,Apple Max,27370,5,12,120428.0,Nagpur,Amazon,Credit Card,2024-10-24
+500,Oppo,Oppo A,105096,1,1,104045.04,Nagpur,Reliance Digital,Cash,2024-06-05
+501,Apple,Apple Ultra,28862,5,1,142866.9,Indore,Local Store,Debit Card,2023-06-26
+502,Apple,Apple Ultra,60591,3,20,145418.4,Kolkata,Local Store,UPI,2024-02-17
+503,Apple,Apple Note,11941,3,14,30807.78,Kolkata,Local Store,EMI,2024-05-06
+504,Xiaomi,Xiaomi S,97571,1,0,97571.0,Indore,Reliance Digital,EMI,2024-11-07
+505,OnePlus,OnePlus Plus,57124,1,19,46270.44,Delhi,Flipkart,Credit Card,2023-02-02
+506,Motorola,Motorola S,87369,1,5,83000.55,Mumbai,Amazon,EMI,2024-09-19
+507,Nokia,Nokia S,49033,1,14,42168.38,Delhi,Amazon,UPI,2024-04-14
+508,OnePlus,OnePlus Plus,53327,1,0,53327.0,Jaipur,Croma,Cash,2023-03-10
+509,OnePlus,OnePlus Max,57194,1,9,52046.54,Pune,Reliance Digital,Cash,2023-06-29
+510,Realme,Realme Plus,22105,5,13,96156.75,Pune,Reliance Digital,Cash,2023-01-08
+511,Oppo,Oppo Plus,86227,4,5,327662.6,Chennai,Local Store,UPI,2023-03-24
+512,Apple,Apple Ultra,32617,5,18,133729.7,Kolkata,Flipkart,EMI,2023-04-30
+513,Nokia,Nokia Pro,117843,1,18,96631.26,Delhi,Amazon,Debit Card,2024-07-02
+514,Infinix,Infinix Pro,20928,1,2,20509.44,Delhi,Local Store,Debit Card,2024-03-23
+515,Xiaomi,Xiaomi S,14759,3,16,37192.68,Bangalore,Flipkart,EMI,2023-12-11
+516,Infinix,Infinix Pro,57641,5,16,242092.2,Delhi,Local Store,Cash,2024-08-04
+517,Samsung,Samsung Note,109348,4,14,376157.12,Hyderabad,Amazon,Cash,2023-07-05
+518,Xiaomi,Xiaomi Max,103611,1,17,85997.13,Hyderabad,Croma,Debit Card,2023-06-08
+519,Infinix,Infinix S,102687,4,16,345028.32,Bangalore,Reliance Digital,Credit Card,2023-10-21
+520,Nokia,Nokia Ultra,22511,5,9,102425.05,Chennai,Local Store,UPI,2024-09-16
+521,Nokia,Nokia S,69204,4,20,221452.8,Nagpur,Amazon,Credit Card,2024-06-18
+522,Samsung,Samsung A,16183,3,2,47578.02,Delhi,Amazon,Debit Card,2024-07-19
+523,Vivo,Vivo Plus,17013,2,0,34026.0,Bangalore,Amazon,Debit Card,2023-06-07
+524,Oppo,Oppo Pro,98335,3,10,265504.5,Jaipur,Reliance Digital,Debit Card,2023-09-24
+525,OnePlus,OnePlus Pro,101763,4,3,394840.44,Mumbai,Local Store,Debit Card,2024-01-17
+526,Nokia,Nokia Note,41413,2,6,77856.44,Bangalore,Flipkart,Credit Card,2024-02-14
+527,Apple,Apple Plus,30961,4,17,102790.52,Indore,Local Store,Credit Card,2024-02-10
+528,Realme,Realme Pro,114703,5,10,516163.5,Indore,Reliance Digital,Cash,2023-04-08
+529,Vivo,Vivo Ultra,105374,2,20,168598.4,Nagpur,Croma,Debit Card,2023-11-15
+530,Apple,Apple Pro,95639,2,2,187452.44,Jaipur,Reliance Digital,Debit Card,2024-02-18
+531,Samsung,Samsung Max,38893,1,9,35392.63,Indore,Flipkart,Credit Card,2024-11-22
+532,Samsung,Samsung Pro,32255,2,19,52253.1,Nagpur,Reliance Digital,Debit Card,2024-01-18
+533,Realme,Realme Plus,87682,4,4,336698.88,Chennai,Reliance Digital,EMI,2023-09-01
+534,Infinix,Infinix Max,107283,1,5,101918.85,Chennai,Local Store,EMI,2024-01-12
+535,Samsung,Samsung Ultra,29370,2,14,50516.4,Delhi,Amazon,Credit Card,2023-09-22
+536,Xiaomi,Xiaomi A,108954,3,19,264758.22,Nagpur,Local Store,EMI,2024-03-20
+537,Apple,Apple Ultra,44577,3,16,112334.04,Chennai,Local Store,Cash,2024-10-03
+538,Samsung,Samsung Plus,110317,1,20,88253.6,Hyderabad,Amazon,Debit Card,2023-11-03
+539,Samsung,Samsung Note,26481,3,6,74676.42,Indore,Amazon,Cash,2023-01-12
+540,Xiaomi,Xiaomi Max,98321,5,8,452276.6,Bangalore,Reliance Digital,Debit Card,2023-09-26
+541,Realme,Realme Max,61238,3,16,154319.76,Indore,Reliance Digital,UPI,2023-11-06
+542,Oppo,Oppo S,10045,3,1,29833.65,Chennai,Reliance Digital,EMI,2024-04-21
+543,Xiaomi,Xiaomi Ultra,109972,5,5,522367.0,Bangalore,Local Store,Debit Card,2024-05-14
+544,Oppo,Oppo A,109304,1,8,100559.68,Indore,Flipkart,EMI,2023-05-28
+545,Apple,Apple Note,81078,5,18,332419.8,Delhi,Reliance Digital,UPI,2024-04-17
+546,Vivo,Vivo Ultra,12699,4,8,46732.32,Kolkata,Local Store,EMI,2024-03-11
+547,OnePlus,OnePlus Plus,110735,4,13,385357.8,Hyderabad,Flipkart,EMI,2024-07-09
+548,Vivo,Vivo A,45029,4,3,174712.52,Mumbai,Local Store,Debit Card,2023-06-12
+549,OnePlus,OnePlus S,26723,3,10,72152.1,Indore,Croma,Cash,2023-09-15
+550,Realme,Realme Pro,106778,2,7,198607.08,Kolkata,Flipkart,Credit Card,2024-03-19
+551,Xiaomi,Xiaomi Note,36958,3,6,104221.56,Chennai,Amazon,Debit Card,2024-05-18
+552,Infinix,Infinix Max,43414,3,14,112008.12,Pune,Reliance Digital,EMI,2023-01-16
+553,Infinix,Infinix Note,80102,4,14,275550.88,Kolkata,Reliance Digital,Cash,2024-03-06
+554,Vivo,Vivo Plus,91683,4,1,363064.68,Bangalore,Local Store,UPI,2023-09-21
+555,Apple,Apple Plus,37583,2,3,72911.02,Jaipur,Local Store,UPI,2023-05-09
+556,Motorola,Motorola S,86999,1,1,86129.01,Kolkata,Local Store,Credit Card,2023-06-12
+557,Samsung,Samsung Note,79278,4,18,260031.84,Delhi,Amazon,UPI,2023-09-14
+558,OnePlus,OnePlus Note,85312,4,6,320773.12,Bangalore,Local Store,Cash,2024-07-25
+559,Nokia,Nokia Ultra,23601,1,20,18880.8,Delhi,Local Store,Debit Card,2024-09-08
+560,Infinix,Infinix Note,42397,1,0,42397.0,Pune,Local Store,Debit Card,2023-02-27
+561,Infinix,Infinix A,7396,1,18,6064.72,Chennai,Croma,Credit Card,2024-10-21
+562,Xiaomi,Xiaomi Ultra,23196,3,5,66108.6,Pune,Flipkart,Cash,2023-09-21
+563,Infinix,Infinix Note,75409,2,0,150818.0,Kolkata,Croma,UPI,2023-06-02
+564,Samsung,Samsung Ultra,94785,2,17,157343.1,Pune,Reliance Digital,Cash,2024-11-08
+565,Vivo,Vivo Pro,77029,1,10,69326.1,Jaipur,Flipkart,Debit Card,2023-07-07
+566,Xiaomi,Xiaomi Ultra,28455,1,7,26463.15,Jaipur,Flipkart,Debit Card,2024-11-15
+567,Vivo,Vivo Note,28821,4,0,115284.0,Indore,Croma,Cash,2023-05-04
+568,Infinix,Infinix Max,114234,1,19,92529.54,Nagpur,Reliance Digital,EMI,2023-12-16
+569,Realme,Realme Plus,73412,4,18,240791.36,Mumbai,Flipkart,Cash,2024-11-14
+570,Vivo,Vivo S,7781,2,5,14783.9,Jaipur,Croma,UPI,2024-04-22
+571,Vivo,Vivo Plus,117532,2,14,202155.04,Hyderabad,Reliance Digital,Debit Card,2024-04-13
+572,Vivo,Vivo Pro,31350,2,2,61446.0,Hyderabad,Croma,Credit Card,2023-03-04
+573,Samsung,Samsung A,16903,1,19,13691.43,Bangalore,Local Store,Cash,2024-01-20
+574,Apple,Apple A,70439,5,1,348673.05,Jaipur,Amazon,EMI,2024-02-05
+575,Xiaomi,Xiaomi Max,51598,1,1,51082.02,Nagpur,Flipkart,UPI,2023-11-07
+576,Vivo,Vivo Note,78147,1,3,75802.59,Delhi,Local Store,Credit Card,2024-09-07
+577,Motorola,Motorola Pro,23828,1,9,21683.48,Indore,Reliance Digital,Cash,2024-02-10
+578,Vivo,Vivo Plus,59132,1,17,49079.56,Indore,Reliance Digital,UPI,2023-11-05
+579,Infinix,Infinix A,35017,3,13,91394.37,Delhi,Amazon,EMI,2024-08-02
+580,Infinix,Infinix Ultra,49150,5,1,243292.5,Pune,Reliance Digital,EMI,2024-07-12
+581,Apple,Apple Pro,29200,5,20,116800.0,Mumbai,Local Store,Cash,2023-02-25
+582,Xiaomi,Xiaomi Max,41980,1,13,36522.6,Indore,Flipkart,Debit Card,2023-03-28
+583,Oppo,Oppo S,66999,5,1,331645.05,Mumbai,Local Store,EMI,2024-01-08
+584,Infinix,Infinix Note,18796,1,5,17856.2,Nagpur,Amazon,UPI,2023-07-22
+585,OnePlus,OnePlus Pro,63754,2,14,109656.88,Pune,Reliance Digital,EMI,2024-01-02
+586,Motorola,Motorola Ultra,62307,2,7,115891.02,Chennai,Croma,Cash,2023-06-14
+587,Xiaomi,Xiaomi S,61631,5,11,274257.95,Kolkata,Flipkart,UPI,2023-09-19
+588,Vivo,Vivo Ultra,30906,5,4,148348.8,Indore,Flipkart,Cash,2024-06-19
+589,OnePlus,OnePlus Ultra,31799,5,18,130375.9,Mumbai,Local Store,Debit Card,2024-01-05
+590,Infinix,Infinix Pro,115582,4,1,457704.72,Chennai,Croma,Credit Card,2023-08-26
+591,Oppo,Oppo Pro,81927,4,10,294937.2,Indore,Croma,Debit Card,2023-11-11
+592,Xiaomi,Xiaomi A,87624,1,12,77109.12,Kolkata,Amazon,Debit Card,2023-07-21
+593,Xiaomi,Xiaomi Pro,108620,2,2,212895.2,Bangalore,Croma,Credit Card,2023-11-30
+594,Xiaomi,Xiaomi Plus,29098,2,16,48884.64,Hyderabad,Amazon,Cash,2024-01-31
+595,Oppo,Oppo A,71700,4,7,266724.0,Kolkata,Local Store,Debit Card,2023-07-04
+596,Apple,Apple Max,61924,1,20,49539.2,Bangalore,Amazon,Cash,2023-07-24
+597,Apple,Apple Note,110395,3,15,281507.25,Chennai,Amazon,Cash,2023-10-18
+598,Motorola,Motorola Max,55779,1,15,47412.15,Delhi,Reliance Digital,Debit Card,2023-05-31
+599,Oppo,Oppo A,53926,5,15,229185.5,Chennai,Reliance Digital,Debit Card,2023-05-09
+600,Oppo,Oppo Plus,32109,3,13,83804.49,Delhi,Croma,Credit Card,2024-03-25
+601,Motorola,Motorola Note,33702,5,6,158399.4,Bangalore,Amazon,EMI,2024-09-24
+602,Vivo,Vivo S,80345,3,5,228983.25,Bangalore,Local Store,Debit Card,2024-05-01
+603,Nokia,Nokia Pro,79466,1,15,67546.1,Bangalore,Amazon,Debit Card,2024-03-05
+604,Nokia,Nokia S,43506,4,1,172283.76,Bangalore,Reliance Digital,Cash,2024-05-25
+605,Vivo,Vivo Note,90051,5,2,441249.9,Mumbai,Reliance Digital,Credit Card,2024-02-29
+606,Nokia,Nokia Ultra,42310,1,1,41886.9,Nagpur,Amazon,UPI,2023-08-15
+607,Apple,Apple Max,83795,1,0,83795.0,Mumbai,Flipkart,EMI,2023-06-04
+608,Vivo,Vivo Plus,51568,1,17,42801.44,Pune,Croma,EMI,2024-07-24
+609,Realme,Realme Note,28538,1,0,28538.0,Delhi,Reliance Digital,Debit Card,2024-10-01
+610,Nokia,Nokia Ultra,13351,5,3,64752.35,Indore,Croma,EMI,2023-01-31
+611,Nokia,Nokia Pro,58928,1,17,48910.24,Pune,Croma,Debit Card,2024-08-15
+612,Vivo,Vivo Note,7381,5,0,36905.0,Hyderabad,Flipkart,UPI,2023-06-01
+613,Realme,Realme Plus,22921,1,16,19253.64,Kolkata,Croma,UPI,2023-07-01
+614,Nokia,Nokia Plus,106262,2,1,210398.76,Jaipur,Local Store,Debit Card,2023-01-09
+615,Motorola,Motorola A,61510,1,0,61510.0,Nagpur,Croma,Cash,2024-03-16
+616,Oppo,Oppo Plus,119809,1,14,103035.74,Chennai,Amazon,Debit Card,2023-10-17
+617,Realme,Realme Max,8063,1,14,6934.18,Nagpur,Croma,Debit Card,2024-08-08
+618,Motorola,Motorola Max,24151,1,13,21011.37,Bangalore,Flipkart,UPI,2023-12-23
+619,Infinix,Infinix Pro,29707,4,20,95062.4,Delhi,Flipkart,Debit Card,2023-01-23
+620,Xiaomi,Xiaomi S,86854,3,15,221477.7,Kolkata,Flipkart,Cash,2023-02-08
+621,Motorola,Motorola Ultra,87229,5,9,396891.95,Bangalore,Local Store,UPI,2023-04-15
+622,Oppo,Oppo A,74352,4,14,255770.88,Nagpur,Reliance Digital,Credit Card,2023-04-02
+623,Infinix,Infinix Plus,40087,5,3,194421.95,Pune,Reliance Digital,Credit Card,2024-03-08
+624,Motorola,Motorola Max,17202,4,16,57798.72,Nagpur,Reliance Digital,Credit Card,2023-01-22
+625,Xiaomi,Xiaomi Note,65598,5,15,278791.5,Jaipur,Croma,Cash,2023-08-08
+626,Samsung,Samsung Ultra,60731,1,6,57087.14,Hyderabad,Reliance Digital,UPI,2023-04-19
+627,Nokia,Nokia A,108073,2,5,205338.7,Hyderabad,Amazon,UPI,2024-01-03
+628,Xiaomi,Xiaomi Pro,75546,2,3,146559.24,Mumbai,Flipkart,Credit Card,2024-09-03
+629,Samsung,Samsung Plus,44778,4,5,170156.4,Kolkata,Croma,EMI,2023-01-08
+630,Samsung,Samsung Plus,13807,2,4,26509.44,Delhi,Flipkart,EMI,2024-11-26
+631,Samsung,Samsung Max,88959,1,16,74725.56,Mumbai,Flipkart,Debit Card,2024-11-18
+632,Realme,Realme Ultra,27995,2,9,50950.9,Pune,Flipkart,UPI,2023-11-01
+633,Vivo,Vivo Ultra,49583,2,3,96191.02,Hyderabad,Local Store,UPI,2023-02-16
+634,Nokia,Nokia Ultra,110387,5,0,551935.0,Mumbai,Amazon,Cash,2024-02-22
+635,Samsung,Samsung Pro,71851,3,5,204775.35,Bangalore,Local Store,EMI,2024-08-27
+636,Apple,Apple Ultra,78954,5,0,394770.0,Jaipur,Local Store,Credit Card,2023-07-23
+637,Apple,Apple A,19689,5,1,97460.55,Chennai,Reliance Digital,UPI,2024-10-04
+638,Xiaomi,Xiaomi Pro,13629,4,2,53425.68,Jaipur,Local Store,Credit Card,2024-08-22
+639,Motorola,Motorola Note,119242,4,15,405422.8,Hyderabad,Reliance Digital,UPI,2023-09-03
+640,Samsung,Samsung Max,8332,3,14,21496.56,Hyderabad,Flipkart,UPI,2024-07-21
+641,Samsung,Samsung Pro,67035,3,0,201105.0,Chennai,Flipkart,Cash,2023-06-19
+642,Realme,Realme Note,30644,5,0,153220.0,Jaipur,Local Store,Cash,2023-02-06
+643,Apple,Apple A,113975,4,8,419428.0,Jaipur,Croma,Cash,2024-01-30
+644,Realme,Realme Pro,79274,2,4,152206.08,Bangalore,Local Store,UPI,2023-01-24
+645,OnePlus,OnePlus Ultra,71213,4,20,227881.6,Indore,Reliance Digital,Debit Card,2024-11-18
+646,Oppo,Oppo A,58997,1,15,50147.45,Bangalore,Croma,Credit Card,2023-07-26
+647,Realme,Realme Pro,69073,5,20,276292.0,Nagpur,Croma,Debit Card,2023-12-18
+648,Samsung,Samsung Pro,24393,5,8,112207.8,Indore,Amazon,EMI,2023-12-19
+649,Samsung,Samsung Plus,31327,2,2,61400.92,Chennai,Reliance Digital,EMI,2024-01-26
+650,Vivo,Vivo Max,88343,5,13,384292.05,Jaipur,Amazon,EMI,2023-06-19
+651,OnePlus,OnePlus Max,97492,4,18,319773.76,Kolkata,Flipkart,Credit Card,2023-02-27
+652,Oppo,Oppo A,30196,4,9,109913.44,Nagpur,Reliance Digital,Debit Card,2024-08-13
+653,Motorola,Motorola S,24857,1,5,23614.15,Delhi,Reliance Digital,EMI,2024-07-09
+654,Samsung,Samsung Max,36446,5,18,149428.6,Nagpur,Amazon,Cash,2024-09-04
+655,OnePlus,OnePlus S,100053,1,12,88046.64,Delhi,Reliance Digital,EMI,2023-11-28
+656,OnePlus,OnePlus Pro,25425,4,15,86445.0,Chennai,Local Store,Cash,2024-07-26
+657,OnePlus,OnePlus Pro,100232,1,0,100232.0,Chennai,Reliance Digital,Credit Card,2024-10-05
+658,Motorola,Motorola Plus,98336,5,4,472012.8,Indore,Flipkart,UPI,2024-07-23
+659,Nokia,Nokia Plus,13738,5,13,59760.3,Indore,Amazon,UPI,2024-09-08
+660,Nokia,Nokia Ultra,37645,3,8,103900.2,Bangalore,Croma,EMI,2024-08-05
+661,Motorola,Motorola Note,13310,5,20,53240.0,Chennai,Croma,Debit Card,2023-11-20
+662,Oppo,Oppo S,94023,1,9,85560.93,Mumbai,Local Store,Debit Card,2024-09-03
+663,Motorola,Motorola Pro,18871,4,5,71709.8,Kolkata,Flipkart,EMI,2023-01-16
+664,Infinix,Infinix S,117718,5,10,529731.0,Mumbai,Local Store,EMI,2024-03-22
+665,Infinix,Infinix A,41481,4,18,136057.68,Jaipur,Amazon,Debit Card,2023-12-04
+666,Vivo,Vivo Pro,119317,5,17,495165.55,Nagpur,Amazon,Debit Card,2024-05-03
+667,Realme,Realme Ultra,107863,2,20,172580.8,Indore,Amazon,UPI,2024-02-14
+668,Infinix,Infinix Max,10556,3,12,27867.84,Nagpur,Amazon,Cash,2024-11-19
+669,Oppo,Oppo Max,29251,1,4,28080.96,Bangalore,Amazon,EMI,2024-06-11
+670,Infinix,Infinix A,48366,4,3,187660.08,Indore,Amazon,UPI,2023-02-02
+671,Xiaomi,Xiaomi Max,89588,2,6,168425.44,Nagpur,Amazon,UPI,2023-10-10
+672,Infinix,Infinix A,77791,1,1,77013.09,Chennai,Flipkart,Cash,2024-04-10
+673,Oppo,Oppo Pro,93026,1,17,77211.58,Chennai,Croma,Cash,2023-10-08
+674,Apple,Apple Ultra,32471,3,17,80852.79,Pune,Croma,EMI,2024-01-07
+675,Apple,Apple Note,113958,4,17,378340.56,Nagpur,Croma,Cash,2023-10-21
+676,Nokia,Nokia S,54118,4,0,216472.0,Mumbai,Local Store,Debit Card,2024-01-01
+677,Nokia,Nokia Note,8181,3,7,22824.99,Chennai,Reliance Digital,Debit Card,2024-02-05
+678,Apple,Apple A,22079,1,0,22079.0,Chennai,Flipkart,Cash,2023-01-08
+679,Samsung,Samsung Note,110933,2,17,184148.78,Chennai,Local Store,UPI,2024-08-23
+680,Infinix,Infinix Plus,96538,4,19,312783.12,Bangalore,Local Store,Credit Card,2024-02-03
+681,Realme,Realme Plus,101809,4,1,403163.64,Indore,Flipkart,Cash,2023-12-01
+682,Realme,Realme A,69270,1,14,59572.2,Hyderabad,Local Store,Debit Card,2023-07-16
+683,Nokia,Nokia Note,25692,5,10,115614.0,Jaipur,Local Store,Cash,2023-06-11
+684,Xiaomi,Xiaomi Ultra,57705,2,4,110793.6,Mumbai,Amazon,Credit Card,2024-09-03
+685,Xiaomi,Xiaomi A,56286,5,5,267358.5,Indore,Flipkart,UPI,2024-02-20
+686,OnePlus,OnePlus S,110109,2,18,180578.76,Mumbai,Flipkart,UPI,2024-06-24
+687,Apple,Apple Pro,114193,1,1,113051.07,Mumbai,Croma,UPI,2024-10-05
+688,Xiaomi,Xiaomi A,96421,1,15,81957.85,Delhi,Reliance Digital,Credit Card,2024-02-07
+689,Xiaomi,Xiaomi S,39450,2,7,73377.0,Hyderabad,Flipkart,UPI,2023-02-24
+690,Samsung,Samsung Ultra,47362,2,11,84304.36,Bangalore,Flipkart,EMI,2023-02-26
+691,Oppo,Oppo Note,84566,1,0,84566.0,Indore,Reliance Digital,Debit Card,2023-01-17
+692,Infinix,Infinix Note,90288,1,18,74036.16,Hyderabad,Amazon,Cash,2024-06-16
+693,Samsung,Samsung Ultra,67413,4,19,218418.12,Jaipur,Croma,UPI,2024-05-27
+694,Motorola,Motorola Plus,70009,4,4,268834.56,Mumbai,Flipkart,Cash,2023-12-16
+695,Vivo,Vivo A,46821,5,11,208353.45,Bangalore,Flipkart,EMI,2023-01-05
+696,Nokia,Nokia Max,94807,4,10,341305.2,Chennai,Flipkart,Credit Card,2024-05-24
+697,OnePlus,OnePlus Pro,56030,1,6,52668.2,Hyderabad,Reliance Digital,Credit Card,2024-03-14
+698,OnePlus,OnePlus Note,34412,1,10,30970.8,Mumbai,Local Store,Credit Card,2023-07-21
+699,Vivo,Vivo A,55708,2,5,105845.2,Chennai,Reliance Digital,Cash,2024-11-14
+700,Nokia,Nokia A,53189,1,10,47870.1,Indore,Flipkart,Credit Card,2023-09-24
+701,Motorola,Motorola S,55277,5,2,270857.3,Bangalore,Reliance Digital,EMI,2023-05-23
+702,Motorola,Motorola Ultra,47720,2,1,94485.6,Nagpur,Local Store,EMI,2024-09-18
+703,OnePlus,OnePlus Max,8681,3,14,22396.98,Nagpur,Amazon,Cash,2024-05-11
+704,Samsung,Samsung Pro,85663,4,20,274121.6,Hyderabad,Reliance Digital,Cash,2024-01-26
+705,Xiaomi,Xiaomi Max,41574,3,15,106013.7,Bangalore,Local Store,Debit Card,2023-07-17
+706,Nokia,Nokia Plus,29062,5,20,116248.0,Mumbai,Amazon,EMI,2024-08-09
+707,Infinix,Infinix A,118108,5,9,537391.4,Indore,Reliance Digital,Debit Card,2023-08-03
+708,Apple,Apple Note,94627,2,18,155188.28,Jaipur,Local Store,Cash,2023-06-11
+709,Realme,Realme A,16543,3,5,47147.55,Indore,Flipkart,EMI,2023-09-21
+710,Motorola,Motorola Max,105335,1,17,87428.05,Nagpur,Croma,Cash,2024-04-14
+711,Infinix,Infinix S,21859,4,13,76069.32,Jaipur,Flipkart,UPI,2024-03-25
+712,Nokia,Nokia Max,100010,3,15,255025.5,Jaipur,Flipkart,Debit Card,2023-10-30
+713,Nokia,Nokia Plus,65411,1,10,58869.9,Indore,Flipkart,Debit Card,2024-11-21
+714,Motorola,Motorola Ultra,49810,5,15,211692.5,Kolkata,Croma,Credit Card,2023-01-02
+715,Realme,Realme Pro,35783,2,16,60115.44,Hyderabad,Croma,EMI,2023-09-10
+716,Samsung,Samsung Ultra,114068,4,20,365017.6,Mumbai,Reliance Digital,Credit Card,2023-11-05
+717,Oppo,Oppo A,90767,5,14,390298.1,Indore,Amazon,Credit Card,2023-07-14
+718,Apple,Apple Plus,12691,5,0,63455.0,Kolkata,Reliance Digital,Debit Card,2023-02-23
+719,Oppo,Oppo Note,43138,1,6,40549.72,Nagpur,Flipkart,Credit Card,2023-10-15
+720,OnePlus,OnePlus Ultra,112144,1,9,102051.04,Hyderabad,Local Store,Debit Card,2024-03-30
+721,Motorola,Motorola Ultra,80091,5,13,348395.85,Mumbai,Reliance Digital,EMI,2024-11-13
+722,Motorola,Motorola Max,25210,5,4,121008.0,Bangalore,Reliance Digital,EMI,2024-05-25
+723,Xiaomi,Xiaomi A,107735,4,11,383536.6,Nagpur,Reliance Digital,Cash,2023-02-04
+724,Realme,Realme Max,39675,4,9,144417.0,Bangalore,Amazon,Debit Card,2024-03-23
+725,Oppo,Oppo Plus,94107,2,0,188214.0,Hyderabad,Local Store,UPI,2024-08-07
+726,Motorola,Motorola Pro,96136,1,0,96136.0,Mumbai,Flipkart,Cash,2023-07-01
+727,Vivo,Vivo A,41393,5,0,206965.0,Chennai,Reliance Digital,Debit Card,2023-01-21
+728,Oppo,Oppo A,56167,2,14,96607.24,Indore,Reliance Digital,Cash,2024-04-24
+729,OnePlus,OnePlus Plus,90135,3,2,264996.9,Indore,Flipkart,Debit Card,2023-11-02
+730,Realme,Realme S,110268,3,20,264643.2,Nagpur,Croma,UPI,2023-03-29
+731,Xiaomi,Xiaomi Ultra,69713,4,13,242601.24,Nagpur,Croma,Cash,2024-07-20
+732,Vivo,Vivo Note,50914,2,11,90626.92,Bangalore,Flipkart,UPI,2024-06-14
+733,Vivo,Vivo A,31148,2,18,51082.72,Hyderabad,Croma,Debit Card,2024-01-10
+734,Realme,Realme S,106736,3,15,272176.8,Bangalore,Local Store,Debit Card,2023-06-28
+735,Apple,Apple Ultra,62544,3,15,159487.2,Indore,Reliance Digital,Credit Card,2024-09-15
+736,Samsung,Samsung S,58856,4,10,211881.6,Delhi,Amazon,UPI,2023-03-19
+737,Apple,Apple Pro,114671,3,1,340572.87,Pune,Reliance Digital,Credit Card,2024-03-22
+738,Motorola,Motorola Ultra,81334,4,15,276535.6,Hyderabad,Amazon,Debit Card,2024-03-30
+739,Realme,Realme A,11573,4,5,43977.4,Nagpur,Reliance Digital,Debit Card,2023-05-14
+740,Vivo,Vivo Plus,30080,3,15,76704.0,Chennai,Amazon,Credit Card,2024-03-24
+741,Nokia,Nokia Note,38848,1,11,34574.72,Indore,Amazon,EMI,2023-03-28
+742,Samsung,Samsung A,43393,1,5,41223.35,Delhi,Reliance Digital,Debit Card,2023-01-21
+743,Vivo,Vivo Note,95145,2,11,169358.1,Kolkata,Reliance Digital,Debit Card,2023-05-18
+744,Oppo,Oppo A,15418,1,3,14955.46,Mumbai,Flipkart,Cash,2024-09-09
+745,Motorola,Motorola Pro,119517,5,14,513923.1,Mumbai,Amazon,Credit Card,2023-02-19
+746,Realme,Realme Note,115893,1,15,98509.05,Jaipur,Reliance Digital,Credit Card,2023-06-01
+747,Infinix,Infinix Plus,82014,5,13,356760.9,Chennai,Croma,UPI,2024-09-09
+748,Xiaomi,Xiaomi Note,77728,5,18,318684.8,Delhi,Croma,Credit Card,2024-09-19
+749,Realme,Realme Pro,83722,2,15,142327.4,Mumbai,Croma,Debit Card,2023-05-31
+750,Xiaomi,Xiaomi Pro,64380,3,4,185414.4,Hyderabad,Croma,Cash,2023-02-24
+751,Apple,Apple A,54266,4,3,210552.08,Delhi,Reliance Digital,Cash,2024-04-29
+752,Realme,Realme A,10331,5,19,41840.55,Indore,Reliance Digital,UPI,2024-02-09
+753,Motorola,Motorola Plus,46093,2,14,79279.96,Jaipur,Local Store,UPI,2023-10-17
+754,Motorola,Motorola Ultra,80109,4,20,256348.8,Jaipur,Amazon,Cash,2024-05-25
+755,Samsung,Samsung Note,106006,4,7,394342.32,Indore,Reliance Digital,EMI,2024-01-28
+756,Vivo,Vivo Max,24678,1,19,19989.18,Delhi,Flipkart,EMI,2024-03-05
+757,Xiaomi,Xiaomi Note,107861,5,13,469195.35,Bangalore,Reliance Digital,Cash,2023-05-30
+758,Infinix,Infinix S,110227,5,18,451930.7,Hyderabad,Amazon,EMI,2024-08-16
+759,Motorola,Motorola Note,112829,5,5,535937.75,Hyderabad,Local Store,Credit Card,2023-08-14
+760,Nokia,Nokia Note,35581,3,8,98203.56,Bangalore,Local Store,UPI,2023-01-07
+761,Apple,Apple Plus,98807,2,12,173900.32,Indore,Amazon,Cash,2024-09-29
+762,Xiaomi,Xiaomi Max,90558,3,8,249940.08,Chennai,Amazon,Credit Card,2024-09-04
+763,Nokia,Nokia S,58228,3,5,165949.8,Bangalore,Amazon,UPI,2024-07-05
+764,Apple,Apple Pro,32498,5,13,141366.3,Kolkata,Croma,UPI,2024-10-14
+765,Infinix,Infinix Pro,75588,4,19,244905.12,Jaipur,Local Store,EMI,2024-10-15
+766,Realme,Realme S,91259,3,16,229972.68,Mumbai,Croma,UPI,2024-11-29
+767,Realme,Realme Max,54638,4,17,181398.16,Indore,Local Store,Debit Card,2023-01-07
+768,Infinix,Infinix S,33411,1,10,30069.9,Jaipur,Croma,Credit Card,2024-07-26
+769,Nokia,Nokia S,83450,5,15,354662.5,Indore,Reliance Digital,Credit Card,2024-08-26
+770,Infinix,Infinix Plus,66205,2,10,119169.0,Chennai,Local Store,UPI,2024-07-09
+771,Xiaomi,Xiaomi S,9798,4,20,31353.6,Hyderabad,Croma,Cash,2024-06-21
+772,Samsung,Samsung Ultra,65688,3,6,185240.16,Jaipur,Local Store,Debit Card,2023-11-17
+773,Vivo,Vivo Plus,67620,4,7,251546.4,Bangalore,Flipkart,Credit Card,2023-07-22
+774,Vivo,Vivo Ultra,94611,3,11,252611.37,Bangalore,Amazon,Credit Card,2023-05-30
+775,Samsung,Samsung Max,46420,1,3,45027.4,Indore,Croma,Debit Card,2023-03-24
+776,Apple,Apple Plus,51178,4,16,171958.08,Jaipur,Croma,Debit Card,2024-06-10
+777,Xiaomi,Xiaomi Ultra,82859,1,15,70430.15,Chennai,Amazon,UPI,2023-12-12
+778,Realme,Realme Note,93509,4,20,299228.8,Chennai,Amazon,Credit Card,2024-12-01
+779,Apple,Apple Ultra,44021,5,5,209099.75,Mumbai,Reliance Digital,Credit Card,2024-06-16
+780,Apple,Apple Max,87499,5,1,433120.05,Hyderabad,Amazon,UPI,2023-07-28
+781,Oppo,Oppo A,107582,4,10,387295.2,Jaipur,Flipkart,EMI,2024-04-26
+782,Samsung,Samsung Max,30730,4,12,108169.6,Kolkata,Reliance Digital,Credit Card,2023-03-02
+783,Xiaomi,Xiaomi A,80951,2,5,153806.9,Pune,Local Store,Debit Card,2023-01-18
+784,Nokia,Nokia Plus,105847,3,1,314365.59,Delhi,Local Store,Debit Card,2024-06-26
+785,Motorola,Motorola Max,117629,3,6,331713.78,Indore,Croma,Debit Card,2023-01-15
+786,OnePlus,OnePlus A,43153,1,20,34522.4,Pune,Amazon,Credit Card,2023-07-26
+787,OnePlus,OnePlus Max,102053,4,9,371472.92,Indore,Local Store,EMI,2023-05-23
+788,OnePlus,OnePlus Pro,49452,3,20,118684.8,Kolkata,Flipkart,UPI,2024-11-24
+789,Infinix,Infinix A,32929,1,18,27001.78,Bangalore,Reliance Digital,UPI,2024-09-13
+790,Vivo,Vivo Plus,21606,3,16,54447.12,Jaipur,Flipkart,Cash,2023-02-19
+791,Vivo,Vivo Plus,18733,3,19,45521.19,Chennai,Croma,Cash,2023-04-28
+792,Nokia,Nokia A,103899,5,7,483130.35,Indore,Amazon,EMI,2023-08-02
+793,OnePlus,OnePlus Pro,108663,4,16,365107.68,Mumbai,Flipkart,Credit Card,2024-04-25
+794,Realme,Realme Pro,28615,5,20,114460.0,Delhi,Croma,Debit Card,2024-04-05
+795,Xiaomi,Xiaomi Max,19815,3,6,55878.3,Bangalore,Amazon,EMI,2023-06-28
+796,Oppo,Oppo Ultra,86933,5,8,399891.8,Pune,Flipkart,Debit Card,2024-05-28
+797,Samsung,Samsung A,67663,2,3,131266.22,Jaipur,Amazon,EMI,2023-05-05
+798,Apple,Apple Pro,52675,3,2,154864.5,Indore,Local Store,Cash,2023-02-06
+799,Nokia,Nokia Max,115070,3,0,345210.0,Mumbai,Flipkart,EMI,2023-08-19
+800,OnePlus,OnePlus Ultra,28928,4,3,112240.64,Indore,Flipkart,EMI,2024-10-24
+801,Apple,Apple Plus,88771,2,12,156236.96,Kolkata,Amazon,EMI,2023-09-18
+802,Realme,Realme Plus,115158,2,7,214193.88,Bangalore,Croma,UPI,2023-05-09
+803,OnePlus,OnePlus S,17350,4,19,56214.0,Kolkata,Flipkart,Debit Card,2023-03-21
+804,Infinix,Infinix Ultra,74690,3,16,188218.8,Chennai,Flipkart,Debit Card,2023-10-04
+805,Oppo,Oppo Plus,115030,3,1,341639.1,Hyderabad,Local Store,UPI,2024-01-12
+806,Samsung,Samsung S,8133,2,3,15778.02,Kolkata,Reliance Digital,EMI,2024-03-05
+807,Vivo,Vivo Max,65682,1,16,55172.88,Kolkata,Flipkart,UPI,2023-07-21
+808,Nokia,Nokia A,13728,5,16,57657.6,Nagpur,Croma,EMI,2024-07-22
+809,Xiaomi,Xiaomi Ultra,15060,1,19,12198.6,Hyderabad,Local Store,Debit Card,2023-11-08
+810,Xiaomi,Xiaomi Max,64279,3,1,190908.63,Nagpur,Amazon,Debit Card,2024-04-24
+811,Nokia,Nokia S,115175,4,10,414630.0,Bangalore,Local Store,Cash,2023-12-12
+812,Xiaomi,Xiaomi Ultra,118576,1,10,106718.4,Chennai,Local Store,Debit Card,2024-08-24
+813,OnePlus,OnePlus Plus,11066,3,8,30542.16,Chennai,Local Store,Cash,2023-11-23
+814,Samsung,Samsung Plus,13046,4,17,43312.72,Mumbai,Flipkart,UPI,2024-07-06
+815,Nokia,Nokia Ultra,24354,4,20,77932.8,Bangalore,Reliance Digital,Credit Card,2023-05-26
+816,Oppo,Oppo A,118675,3,16,299061.0,Mumbai,Flipkart,Credit Card,2024-01-17
+817,Xiaomi,Xiaomi A,25959,3,19,63080.37,Pune,Flipkart,Cash,2024-11-23
+818,Realme,Realme Ultra,50263,2,1,99520.74,Hyderabad,Reliance Digital,Debit Card,2024-08-21
+819,Apple,Apple Ultra,104606,2,9,190382.92,Indore,Croma,EMI,2023-01-01
+820,Realme,Realme Pro,19869,5,19,80469.45,Pune,Croma,Debit Card,2023-03-05
+821,Infinix,Infinix Pro,119277,5,15,506927.25,Nagpur,Amazon,Debit Card,2023-11-28
+822,Nokia,Nokia Plus,94558,3,0,283674.0,Bangalore,Reliance Digital,EMI,2024-10-01
+823,Nokia,Nokia Max,80471,3,15,205201.05,Nagpur,Flipkart,Credit Card,2023-06-15
+824,Oppo,Oppo Note,59733,1,16,50175.72,Nagpur,Amazon,EMI,2024-05-04
+825,Infinix,Infinix Pro,116472,3,3,338933.52,Nagpur,Amazon,EMI,2024-03-14
+826,OnePlus,OnePlus S,85927,5,1,425338.65,Jaipur,Croma,Credit Card,2023-05-06
+827,Vivo,Vivo A,62729,3,15,159958.95,Jaipur,Croma,UPI,2023-02-13
+828,Vivo,Vivo Pro,63730,4,3,247272.4,Hyderabad,Amazon,Credit Card,2023-10-30
+829,OnePlus,OnePlus Max,84369,3,4,242982.72,Nagpur,Amazon,UPI,2024-11-11
+830,Xiaomi,Xiaomi Max,70978,1,15,60331.3,Pune,Reliance Digital,Credit Card,2023-03-23
+831,Motorola,Motorola A,64326,3,7,179469.54,Nagpur,Amazon,Debit Card,2024-11-09
+832,Samsung,Samsung Ultra,48538,5,12,213567.2,Delhi,Croma,Credit Card,2024-10-26
+833,Infinix,Infinix Pro,37782,1,6,35515.08,Indore,Local Store,Debit Card,2023-12-10
+834,Nokia,Nokia A,60051,2,17,99684.66,Hyderabad,Flipkart,Credit Card,2023-01-09
+835,Apple,Apple S,90921,5,5,431874.75,Kolkata,Croma,UPI,2024-06-10
+836,Vivo,Vivo S,23848,5,16,100161.6,Nagpur,Local Store,Cash,2024-07-05
+837,Vivo,Vivo Plus,69249,2,10,124648.2,Jaipur,Local Store,EMI,2023-05-09
+838,Nokia,Nokia Ultra,48435,4,19,156929.4,Nagpur,Local Store,UPI,2023-09-24
+839,Realme,Realme Plus,77553,1,1,76777.47,Kolkata,Flipkart,EMI,2023-10-09
+840,Oppo,Oppo Plus,106726,3,17,265747.74,Jaipur,Reliance Digital,UPI,2023-02-25
+841,Samsung,Samsung Ultra,13476,1,12,11858.88,Pune,Local Store,Cash,2023-06-20
+842,Samsung,Samsung Note,37828,4,19,122562.72,Pune,Local Store,UPI,2024-07-28
+843,Realme,Realme Note,12161,3,0,36483.0,Indore,Croma,UPI,2023-05-06
+844,Realme,Realme Max,101982,2,12,179488.32,Indore,Croma,UPI,2023-06-06
+845,Samsung,Samsung Pro,70421,3,8,194361.96,Pune,Amazon,EMI,2024-08-20
+846,Infinix,Infinix Pro,81593,4,2,319844.56,Jaipur,Flipkart,Credit Card,2023-11-21
+847,Nokia,Nokia Max,60640,3,15,154632.0,Delhi,Croma,Debit Card,2023-08-08
+848,Realme,Realme Ultra,111920,1,2,109681.6,Kolkata,Croma,Debit Card,2023-04-21
+849,Infinix,Infinix Note,112564,5,16,472768.8,Jaipur,Amazon,Credit Card,2023-09-08
+850,Realme,Realme Pro,86735,5,7,403317.75,Kolkata,Local Store,Debit Card,2023-02-13
+851,Infinix,Infinix Note,99811,1,19,80846.91,Bangalore,Croma,EMI,2023-11-03
+852,Oppo,Oppo Max,14298,5,2,70060.2,Nagpur,Amazon,UPI,2023-11-27
+853,Xiaomi,Xiaomi Max,59920,3,2,176164.8,Pune,Croma,Credit Card,2024-02-20
+854,Realme,Realme Plus,50245,1,11,44718.05,Delhi,Flipkart,Debit Card,2023-11-06
+855,Xiaomi,Xiaomi S,103573,5,16,435006.6,Indore,Flipkart,EMI,2024-07-11
+856,Xiaomi,Xiaomi Pro,50328,3,12,132865.92,Kolkata,Flipkart,Credit Card,2023-11-26
+857,Infinix,Infinix Pro,62239,4,5,236508.2,Kolkata,Amazon,Credit Card,2024-07-05
+858,Motorola,Motorola Ultra,63541,4,1,251622.36,Bangalore,Amazon,UPI,2024-04-14
+859,Xiaomi,Xiaomi Note,111676,1,17,92691.08,Hyderabad,Local Store,UPI,2023-01-29
+860,Samsung,Samsung S,91992,3,9,251138.16,Jaipur,Amazon,EMI,2023-08-30
+861,Realme,Realme Max,11302,4,6,42495.52,Mumbai,Amazon,Debit Card,2024-03-26
+862,Realme,Realme S,100193,1,3,97187.21,Indore,Local Store,EMI,2024-01-23
+863,Apple,Apple Max,35822,5,20,143288.0,Hyderabad,Amazon,Debit Card,2023-03-21
+864,Samsung,Samsung Note,52287,2,14,89933.64,Kolkata,Flipkart,Debit Card,2023-11-24
+865,Oppo,Oppo Max,62970,4,20,201504.0,Kolkata,Amazon,EMI,2024-09-08
+866,Realme,Realme Ultra,53859,1,12,47395.92,Bangalore,Local Store,Debit Card,2023-10-16
+867,OnePlus,OnePlus Plus,109980,4,15,373932.0,Delhi,Local Store,Cash,2024-04-30
+868,Xiaomi,Xiaomi Ultra,11053,2,12,19453.28,Mumbai,Local Store,Credit Card,2023-02-26
+869,OnePlus,OnePlus Note,65886,1,11,58638.54,Mumbai,Croma,Cash,2023-11-04
+870,Realme,Realme Plus,42175,2,12,74228.0,Chennai,Amazon,EMI,2024-10-26
+871,Vivo,Vivo Pro,93213,2,7,173376.18,Pune,Croma,EMI,2024-01-05
+872,Realme,Realme S,104529,4,17,347036.28,Chennai,Amazon,Debit Card,2024-03-15
+873,Realme,Realme A,111124,5,20,444496.0,Nagpur,Reliance Digital,Cash,2023-05-02
+874,Vivo,Vivo A,24250,2,17,40255.0,Nagpur,Local Store,UPI,2024-04-16
+875,Realme,Realme Max,23623,4,5,89767.4,Pune,Local Store,Cash,2024-06-25
+876,Realme,Realme A,52831,3,13,137888.91,Indore,Reliance Digital,UPI,2023-05-27
+877,Motorola,Motorola A,27454,3,3,79891.14,Bangalore,Croma,EMI,2023-02-27
+878,Apple,Apple Pro,86039,2,6,161753.32,Chennai,Local Store,UPI,2023-01-11
+879,Xiaomi,Xiaomi Max,69853,2,8,128529.52,Bangalore,Amazon,Credit Card,2023-09-27
+880,Oppo,Oppo Plus,95565,2,9,173928.3,Indore,Flipkart,Cash,2024-01-28
+881,Oppo,Oppo S,55149,3,2,162138.06,Bangalore,Reliance Digital,Cash,2024-07-01
+882,Infinix,Infinix Note,53641,4,20,171651.2,Pune,Local Store,UPI,2024-03-25
+883,Xiaomi,Xiaomi Ultra,38323,3,5,109220.55,Kolkata,Local Store,Cash,2023-10-04
+884,Motorola,Motorola S,64137,2,17,106467.42,Hyderabad,Reliance Digital,Debit Card,2024-03-02
+885,Oppo,Oppo Pro,45384,1,16,38122.56,Pune,Reliance Digital,UPI,2023-11-18
+886,OnePlus,OnePlus Note,21122,3,20,50692.8,Chennai,Reliance Digital,EMI,2023-11-29
+887,Infinix,Infinix Note,78426,5,4,376444.8,Mumbai,Reliance Digital,Cash,2024-09-30
+888,Apple,Apple Note,41870,5,7,194695.5,Delhi,Amazon,EMI,2024-10-19
+889,Xiaomi,Xiaomi Pro,84594,2,6,159036.72,Delhi,Amazon,Cash,2023-08-14
+890,Nokia,Nokia Max,112867,5,18,462754.7,Nagpur,Croma,EMI,2024-10-02
+891,Nokia,Nokia A,37521,1,20,30016.8,Hyderabad,Local Store,EMI,2024-10-31
+892,Infinix,Infinix Pro,48510,3,20,116424.0,Bangalore,Local Store,Credit Card,2023-06-16
+893,Xiaomi,Xiaomi Plus,106898,2,2,209520.08,Kolkata,Amazon,Credit Card,2023-01-07
+894,Xiaomi,Xiaomi S,87852,2,5,166918.8,Bangalore,Amazon,UPI,2024-08-04
+895,Xiaomi,Xiaomi Plus,101645,1,17,84365.35,Bangalore,Amazon,EMI,2024-07-07
+896,Nokia,Nokia Ultra,49949,5,4,239755.2,Mumbai,Amazon,EMI,2024-06-25
+897,OnePlus,OnePlus Note,78020,4,11,277751.2,Hyderabad,Reliance Digital,Debit Card,2024-04-26
+898,Infinix,Infinix Pro,86445,5,9,393324.75,Mumbai,Local Store,EMI,2023-08-10
+899,Motorola,Motorola Note,77913,5,9,354504.15,Hyderabad,Local Store,Debit Card,2024-04-28
+900,Vivo,Vivo Pro,26968,5,20,107872.0,Mumbai,Flipkart,Debit Card,2023-06-02
+901,Realme,Realme Pro,51488,1,0,51488.0,Jaipur,Flipkart,Cash,2024-09-27
+902,OnePlus,OnePlus Note,59624,2,19,96590.88,Nagpur,Reliance Digital,EMI,2024-08-15
+903,Samsung,Samsung Max,86625,3,6,244282.5,Jaipur,Amazon,EMI,2023-12-11
+904,Xiaomi,Xiaomi Plus,63721,3,14,164400.18,Nagpur,Local Store,Credit Card,2023-09-25
+905,OnePlus,OnePlus Max,97624,1,6,91766.56,Jaipur,Local Store,Credit Card,2024-02-21
+906,Realme,Realme Max,87759,5,3,425631.15,Hyderabad,Local Store,Cash,2023-05-25
+907,OnePlus,OnePlus Note,62478,5,9,284274.9,Pune,Croma,Credit Card,2023-11-09
+908,Apple,Apple Note,69457,3,20,166696.8,Bangalore,Flipkart,Credit Card,2024-08-08
+909,Xiaomi,Xiaomi Plus,55322,2,5,105111.8,Nagpur,Amazon,EMI,2024-08-11
+910,Infinix,Infinix Plus,58422,5,19,236609.1,Kolkata,Croma,Debit Card,2024-11-05
+911,Xiaomi,Xiaomi Note,54808,2,20,87692.8,Hyderabad,Amazon,Credit Card,2023-08-08
+912,Realme,Realme Pro,96922,3,15,247151.1,Delhi,Reliance Digital,UPI,2024-07-01
+913,Apple,Apple Max,73402,3,16,184973.04,Mumbai,Flipkart,EMI,2023-08-30
+914,Infinix,Infinix Max,67044,4,13,233313.12,Nagpur,Flipkart,UPI,2024-06-08
+915,Apple,Apple Ultra,99656,5,19,403606.8,Chennai,Local Store,EMI,2024-03-02
+916,Samsung,Samsung Note,23182,2,16,38945.76,Hyderabad,Croma,Credit Card,2024-10-19
+917,Samsung,Samsung Pro,108574,1,14,93373.64,Mumbai,Local Store,Credit Card,2024-05-23
+918,Oppo,Oppo Max,106406,5,19,430944.3,Pune,Amazon,Debit Card,2024-04-01
+919,Xiaomi,Xiaomi Ultra,92616,4,13,322303.68,Jaipur,Amazon,Credit Card,2024-06-19
+920,Vivo,Vivo S,12223,1,20,9778.4,Kolkata,Amazon,Credit Card,2023-08-20
+921,Samsung,Samsung Note,104106,2,4,199883.52,Nagpur,Croma,EMI,2023-09-30
+922,Oppo,Oppo S,32485,5,2,159176.5,Bangalore,Amazon,Cash,2023-05-21
+923,Nokia,Nokia A,31562,5,9,143607.1,Hyderabad,Local Store,EMI,2024-02-23
+924,Oppo,Oppo Ultra,85413,1,1,84558.87,Bangalore,Croma,Credit Card,2024-08-05
+925,Samsung,Samsung Ultra,112473,3,8,310425.48,Nagpur,Local Store,Credit Card,2024-04-23
+926,Oppo,Oppo Note,39709,3,14,102449.22,Jaipur,Croma,Cash,2023-07-12
+927,Samsung,Samsung Plus,43299,4,4,166268.16,Pune,Croma,Cash,2023-06-28
+928,OnePlus,OnePlus A,54490,2,2,106800.4,Delhi,Reliance Digital,Cash,2023-12-05
+929,Oppo,Oppo Note,29582,4,8,108861.76,Bangalore,Flipkart,Credit Card,2024-03-20
+930,OnePlus,OnePlus Plus,37672,2,17,62535.52,Hyderabad,Flipkart,UPI,2024-11-16
+931,Motorola,Motorola S,104006,4,6,391062.56,Jaipur,Flipkart,Debit Card,2024-03-16
+932,Motorola,Motorola Max,47166,3,10,127348.2,Mumbai,Reliance Digital,Debit Card,2024-03-24
+933,OnePlus,OnePlus Plus,111015,3,13,289749.15,Hyderabad,Reliance Digital,Credit Card,2023-08-26
+934,Infinix,Infinix Plus,40200,5,15,170850.0,Jaipur,Reliance Digital,UPI,2024-05-14
+935,Samsung,Samsung Max,101067,5,1,500281.65,Pune,Flipkart,Cash,2023-09-29
+936,Apple,Apple Max,63761,4,6,239741.36,Mumbai,Amazon,Credit Card,2024-10-12
+937,Motorola,Motorola Plus,10637,4,11,37867.72,Delhi,Flipkart,EMI,2023-08-12
+938,Motorola,Motorola Note,79842,1,5,75849.9,Hyderabad,Croma,Cash,2024-06-28
+939,Xiaomi,Xiaomi Note,110916,2,4,212958.72,Mumbai,Flipkart,UPI,2024-09-25
+940,Nokia,Nokia Pro,59484,3,2,174882.96,Bangalore,Reliance Digital,EMI,2023-12-03
+941,Xiaomi,Xiaomi A,37867,5,20,151468.0,Delhi,Reliance Digital,EMI,2024-05-03
+942,Motorola,Motorola Plus,13292,3,19,32299.56,Nagpur,Amazon,Credit Card,2023-10-25
+943,Vivo,Vivo Note,104951,1,20,83960.8,Hyderabad,Reliance Digital,Cash,2023-05-20
+944,Apple,Apple Max,36024,1,3,34943.28,Pune,Reliance Digital,UPI,2024-02-04
+945,Samsung,Samsung Pro,75575,4,17,250909.0,Chennai,Amazon,Credit Card,2023-04-06
+946,Oppo,Oppo Ultra,49060,2,3,95176.4,Indore,Local Store,UPI,2023-06-09
+947,Samsung,Samsung Pro,25275,3,1,75066.75,Bangalore,Croma,Debit Card,2023-08-10
+948,Xiaomi,Xiaomi S,113986,2,17,189216.76,Indore,Croma,EMI,2024-10-17
+949,Infinix,Infinix S,33384,2,4,64097.28,Nagpur,Croma,EMI,2023-02-06
+950,Samsung,Samsung S,113287,1,1,112154.13,Nagpur,Croma,EMI,2024-05-27
+951,Apple,Apple Pro,85076,2,15,144629.2,Indore,Amazon,EMI,2023-01-21
+952,Oppo,Oppo S,66303,1,16,55694.52,Hyderabad,Local Store,Cash,2024-01-11
+953,Oppo,Oppo S,41946,1,12,36912.48,Mumbai,Croma,Debit Card,2023-10-13
+954,Realme,Realme S,45751,4,20,146403.2,Pune,Croma,Credit Card,2024-06-25
+955,Vivo,Vivo A,73024,4,11,259965.44,Jaipur,Croma,Credit Card,2024-08-28
+956,Realme,Realme Ultra,53384,2,0,106768.0,Pune,Reliance Digital,Cash,2024-01-17
+957,Vivo,Vivo Pro,84797,2,3,164506.18,Bangalore,Amazon,Debit Card,2023-11-18
+958,Samsung,Samsung S,22395,5,13,97418.25,Delhi,Amazon,Cash,2024-08-04
+959,OnePlus,OnePlus Pro,52370,1,14,45038.2,Bangalore,Croma,Credit Card,2024-01-01
+960,Samsung,Samsung Max,106530,1,7,99072.9,Mumbai,Flipkart,UPI,2024-01-19
+961,Samsung,Samsung S,31128,2,5,59143.2,Hyderabad,Amazon,Credit Card,2023-09-13
+962,OnePlus,OnePlus Note,104857,3,9,286259.61,Jaipur,Reliance Digital,UPI,2023-12-11
+963,Xiaomi,Xiaomi Plus,104561,4,5,397331.8,Pune,Flipkart,UPI,2024-01-13
+964,Apple,Apple Pro,84493,2,19,136878.66,Hyderabad,Amazon,UPI,2023-04-20
+965,OnePlus,OnePlus A,91782,4,6,345100.32,Chennai,Local Store,Credit Card,2023-01-22
+966,Xiaomi,Xiaomi Ultra,63832,2,0,127664.0,Hyderabad,Amazon,Credit Card,2023-04-21
+967,OnePlus,OnePlus Max,11724,1,3,11372.28,Indore,Croma,Cash,2023-02-07
+968,Oppo,Oppo S,61630,3,17,153458.7,Chennai,Croma,Cash,2024-09-23
+969,Motorola,Motorola Max,19621,2,4,37672.32,Delhi,Croma,UPI,2023-04-01
+970,OnePlus,OnePlus Max,43735,3,20,104964.0,Chennai,Amazon,UPI,2023-02-19
+971,Nokia,Nokia Ultra,110792,3,2,325728.48,Pune,Croma,UPI,2024-12-01
+972,Xiaomi,Xiaomi Ultra,57371,5,17,238089.65,Jaipur,Amazon,UPI,2023-02-26
+973,Vivo,Vivo A,38258,2,2,74985.68,Mumbai,Reliance Digital,UPI,2023-12-22
+974,Apple,Apple Pro,24847,1,0,24847.0,Chennai,Croma,Cash,2024-10-09
+975,Infinix,Infinix Max,110364,3,16,278117.28,Hyderabad,Amazon,UPI,2023-06-28
+976,Xiaomi,Xiaomi Pro,52435,3,1,155731.95,Delhi,Reliance Digital,Credit Card,2024-08-30
+977,Xiaomi,Xiaomi Max,88820,3,18,218497.2,Hyderabad,Reliance Digital,UPI,2024-09-05
+978,Infinix,Infinix A,21144,1,18,17338.08,Nagpur,Amazon,EMI,2023-10-29
+979,OnePlus,OnePlus Plus,10947,1,20,8757.6,Kolkata,Amazon,Cash,2024-06-12
+980,OnePlus,OnePlus S,80536,5,9,366438.8,Delhi,Amazon,Cash,2024-08-04
+981,Infinix,Infinix Note,72083,4,5,273915.4,Mumbai,Local Store,Cash,2023-09-05
+982,Apple,Apple Max,22297,1,10,20067.3,Hyderabad,Reliance Digital,EMI,2023-09-02
+983,OnePlus,OnePlus S,97000,1,6,91180.0,Chennai,Local Store,UPI,2024-08-11
+984,Nokia,Nokia Note,76302,3,1,226616.94,Indore,Local Store,Cash,2024-06-09
+985,Infinix,Infinix Plus,100487,5,15,427069.75,Jaipur,Croma,EMI,2023-01-19
+986,Apple,Apple A,66087,2,2,129530.52,Hyderabad,Croma,Debit Card,2024-04-24
+987,Infinix,Infinix Note,61181,3,2,179872.14,Hyderabad,Local Store,Cash,2024-11-20
+988,Realme,Realme Plus,34190,2,4,65644.8,Hyderabad,Local Store,UPI,2023-09-05
+989,Oppo,Oppo Pro,12162,2,17,20188.92,Bangalore,Amazon,Credit Card,2024-05-12
+990,Infinix,Infinix Note,60420,1,3,58607.4,Hyderabad,Local Store,EMI,2023-06-07
+991,Motorola,Motorola Ultra,22682,2,5,43095.8,Delhi,Reliance Digital,EMI,2024-07-28
+992,Infinix,Infinix Ultra,59169,4,9,215375.16,Indore,Flipkart,Debit Card,2023-03-28
+993,Samsung,Samsung Note,47960,3,5,136686.0,Chennai,Flipkart,UPI,2023-05-11
+994,Vivo,Vivo Ultra,21077,2,2,41310.92,Chennai,Amazon,Cash,2024-02-03
+995,Infinix,Infinix A,99024,4,20,316876.8,Chennai,Flipkart,EMI,2024-01-30
+996,Apple,Apple Max,21202,2,11,37739.56,Hyderabad,Local Store,UPI,2023-10-28
+997,Infinix,Infinix A,95083,5,7,442135.95,Mumbai,Reliance Digital,UPI,2023-02-12
+998,Xiaomi,Xiaomi Pro,22645,2,4,43478.4,Hyderabad,Amazon,Credit Card,2023-01-28
+999,OnePlus,OnePlus S,46945,4,14,161490.8,Hyderabad,Croma,UPI,2023-07-29
+1000,OnePlus,OnePlus Max,71363,1,11,63513.07,Delhi,Flipkart,Credit Card,2023-10-16
